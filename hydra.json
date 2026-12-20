@@ -232,6 +232,30 @@
       "uris": [
         "magnet:?xt=urn:btih:9ee24210cabad67d28327c2666767ca0dfb417fd&dn=Ant.Mill.Inc.rar"
       ]
+    },
+    {
+      "title": "Pave The Universe",
+      "uploadDate": "2026-12-19T10:37:23.000Z",
+      "fileSize": "140.56 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1d76ff65ff136f4870111e7f365455d8ebfeb19f&dn=Pave.The.Universe.rar"
+      ]
+    },
+    {
+      "title": "Blood Rails",
+      "uploadDate": "2026-12-19T10:37:15.000Z",
+      "fileSize": "4.63 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:a54e3c05634d91b0949c4d8085c48ec32f29a03b&dn=Blood.Rails.rar"
+      ]
+    },
+    {
+      "title": "All Peaceful at the Adventurer`s Guild Today.",
+      "uploadDate": "2026-12-19T10:37:08.000Z",
+      "fileSize": "96.60 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b2e4b9ff217f78bf82a182cc8747db299da14089&dn=All.Peaceful.at.the.Adventurers.Guild.Today.rar"
+      ]
     }
   ]
 }

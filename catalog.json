@@ -319,6 +319,40 @@
         "magnet:?xt=urn:btih:9ee24210cabad67d28327c2666767ca0dfb417fd&dn=Ant.Mill.Inc.rar"
       ],
       "modified": "2026-12-19T10:39:50+00:00"
+    },
+    "https://igg-games.com/pave-the-universe-free-download.html": {
+      "title": "Pave The Universe",
+      "version": null,
+      "releaseDate": "15 Dec, 2026",
+      "uploadDate": "2026-12-19T10:37:23.000Z",
+      "fileSize": "140.56 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1d76ff65ff136f4870111e7f365455d8ebfeb19f&dn=Pave.The.Universe.rar"
+      ],
+      "modified": "2026-12-19T10:39:44+00:00"
+    },
+    "https://igg-games.com/blood-rails-free-download.html": {
+      "title": "Blood Rails",
+      "version": null,
+      "releaseDate": "17 Dec, 2026",
+      "uploadDate": "2026-12-19T10:37:15.000Z",
+      "fileSize": "4.63 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:a54e3c05634d91b0949c4d8085c48ec32f29a03b&dn=Blood.Rails.rar"
+      ],
+      "modified": "2026-12-19T10:39:57+00:00"
+    },
+    "https://igg-games.com/all-peaceful-at-the-adventurers-guild-today-free-download.html": {
+      "title": "All Peaceful at the Adventurer`s Guild Today.",
+      "version": null,
+      "releaseDate": "25 Nov, 2026",
+      "uploadDate": "2026-12-19T10:37:08.000Z",
+      "fileSize": "96.60 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b2e4b9ff217f78bf82a182cc8747db299da14089&dn=All.Peaceful.at.the.Adventurers.Guild.Today.rar"
+      ],
+      "modified": "2026-12-19T10:40:03+00:00"
     }
-  }
+  },
+  "retry": {}
 }
