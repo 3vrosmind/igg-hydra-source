@@ -2,6 +2,14 @@
   "name": "IGG-Games",
   "downloads": [
     {
+      "title": "Age of Water",
+      "uploadDate": "2026-12-22T16:26:26.000Z",
+      "fileSize": "15.02 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:8788908adf6c0bc593411a65261bde3a7843beec&dn=Age.of.Water-RUNE"
+      ]
+    },
+    {
       "title": "Leaf Sorter Revolution",
       "uploadDate": "2026-12-22T08:22:47.000Z",
       "fileSize": "104.73 MB",
@@ -6239,6 +6247,838 @@
       "fileSize": "342.32 MB",
       "uris": [
         "magnet:?xt=urn:btih:5371735f0fa52587309872cd6806c43b342d9b79&dn=Nullnest.rar"
+      ]
+    },
+    {
+      "title": "Fruit Store Simulator",
+      "uploadDate": "2026-11-25T00:20:04.000Z",
+      "fileSize": "1.84 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:f7929ed441d88ee3adad08924f332e0fa97e51c2&dn=Fruit.Store.Simulator.rar"
+      ]
+    },
+    {
+      "title": "KARAKARA3",
+      "uploadDate": "2026-11-25T00:19:56.000Z",
+      "fileSize": "1.58 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:87b91d84feeaf344df3f671905b66a8b4b723e3e&dn=KARAKARA3.rar"
+      ]
+    },
+    {
+      "title": "VacBot Simulator",
+      "uploadDate": "2026-11-25T00:19:48.000Z",
+      "fileSize": "1.31 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:5c405f8cb1985b6d5bd4877196552fd06ae04311&dn=VacBot.Simulator.rar"
+      ]
+    },
+    {
+      "title": "Twilight Requiem",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "5.46 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:db3055ce7c659446a3b407785a0acbd1879d4207&dn=Twilight.Requiem.rar"
+      ]
+    },
+    {
+      "title": "Three Kingdoms: Supremacy",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "2.49 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:2c745945cec0cacd3aa02208ae3cfa5650bde115&dn=Three.Kingdoms.Supremacy.rar"
+      ]
+    },
+    {
+      "title": "Sort the Creatures",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "944.13 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3b84243c378ea7e768eaab40bf432a4e856ca57b&dn=Sort.the.Creatures.rar"
+      ]
+    },
+    {
+      "title": "Grimdelve",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "447.31 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:507e4d561246df00bed970ea10ade9a169660a9c&dn=Grimdelve.rar"
+      ]
+    },
+    {
+      "title": "Forge the Fates",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "531.00 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3939be15c1c65246e82e56a9a026d2e040f453f8&dn=Forge.the.Fates.rar"
+      ]
+    },
+    {
+      "title": "Dance of Elements",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "121.10 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2c9c964cf75023f2fb656802fac932592cdaf02c&dn=Dance.of.Elements.rar"
+      ]
+    },
+    {
+      "title": "Artificial Ambition",
+      "uploadDate": "2026-11-25T00:16:01.000Z",
+      "fileSize": "1.31 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ed5398451ca8bb582471ce46406147417c8268b8&dn=Artificial.Ambition.rar"
+      ]
+    },
+    {
+      "title": "Vampirio",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "149.02 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1a17ecc7924e11c3e76be5a028ddf9e0f809a544&dn=Vampirio.rar"
+      ]
+    },
+    {
+      "title": "The Cat in Yellow",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "50.71 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:937ce1009e7f3dd6be055d1bf9a0bc6a910694d8&dn=The.Cat.in.Yellow.rar"
+      ]
+    },
+    {
+      "title": "POHMIELISKO",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "2.60 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:dd66c4e8cddc4abe6a173271a2bdfcef80139238&dn=POHMIELISKO.rar"
+      ]
+    },
+    {
+      "title": "Goshiwon | 고시원",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "869.07 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6c2fc5dc46c1ce657ebcb2e4c58412e0365abaa8&dn=Goshiwon.rar"
+      ]
+    },
+    {
+      "title": "Fox Flare Night",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "251.02 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2621f9a48014f6cd3a5e69e2eb2d0286a214b1ba&dn=Fox.Flare.Night.rar"
+      ]
+    },
+    {
+      "title": "Dead Ringer",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "348.19 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:16700eabcc189950fd7ef2cd05fa8c15bf52e12d&dn=Dead.Ringer.rar"
+      ]
+    },
+    {
+      "title": "Clogwork",
+      "uploadDate": "2026-11-25T00:15:01.000Z",
+      "fileSize": "138.07 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:75c1ae227d2df620dcd62e8781adea8ebb27b129&dn=Clogwork.rar"
+      ]
+    },
+    {
+      "title": "Kemono Mahjong",
+      "uploadDate": "2026-11-25T00:14:01.000Z",
+      "fileSize": "195.95 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4883532dd719ccc6fdd0a4144c778ad642f928a3&dn=Kemono.Mahjong.rar"
+      ]
+    },
+    {
+      "title": "Dreadborne Dungeon",
+      "uploadDate": "2026-11-25T00:14:01.000Z",
+      "fileSize": "273.54 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:f1a56c68266fd33525d362577d574b122511d6e2&dn=Dreadborne.Dungeon.rar"
+      ]
+    },
+    {
+      "title": "Sia Desktop Pet",
+      "uploadDate": "2026-11-24T21:03:01.000Z",
+      "fileSize": "223.89 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5c80aac7379b9546221f898e24f908b718239596&dn=Sia.Desktop.Pet.rar"
+      ]
+    },
+    {
+      "title": "League Manager 2027",
+      "uploadDate": "2026-11-24T21:03:01.000Z",
+      "fileSize": "402.58 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:26e7453e1b4b5c5f90951656ee635f4f9e3b2076&dn=League.Manager.2027.rar"
+      ]
+    },
+    {
+      "title": "Alone at School:Christmas",
+      "uploadDate": "2026-11-24T21:03:01.000Z",
+      "fileSize": "3.65 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:5309f4cf0af7ae02bce538bd8288f0bd563d03f3&dn=Alone.at.SchoolChristmas.rar"
+      ]
+    },
+    {
+      "title": "Eletta",
+      "uploadDate": "2026-11-24T21:02:01.000Z",
+      "fileSize": "819.16 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:8754f08b4d18fa610e5b0cd3c51a95b89b110a56&dn=Eletta.rar"
+      ]
+    },
+    {
+      "title": "Dear President",
+      "uploadDate": "2026-11-24T21:02:01.000Z",
+      "fileSize": "154.69 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3501d1196979a5c52f3579da3d7fecf6e2b37326&dn=Dear.President.rar"
+      ]
+    },
+    {
+      "title": "Well Dweller (v1.0.4.0)",
+      "uploadDate": "2026-11-24T19:40:09.000Z",
+      "fileSize": "686.96 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:003fc2ffdded6f0c91dc74de1ce6ebaffcc47ef1&dn=Well.Dweller-RUNE"
+      ]
+    },
+    {
+      "title": "A Thousand Cloys",
+      "uploadDate": "2026-11-24T19:39:12.000Z",
+      "fileSize": "135.89 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:8cc5ef46fff63b0a5855827ddc40a067db057abd&dn=A.Thousand.Cloys.rar"
+      ]
+    },
+    {
+      "title": "Internet Cafe 98",
+      "uploadDate": "2026-11-24T19:39:05.000Z",
+      "fileSize": "74.81 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:cf9d8fee6a0027f23086a907ae8ac745b4950422&dn=Internet.Cafe.98.rar"
+      ]
+    },
+    {
+      "title": "C.L.T.",
+      "uploadDate": "2026-11-24T19:38:56.000Z",
+      "fileSize": "334.15 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:f2cc2921fbddc6494ceba095970b314b4dbbd664&dn=C.L.T.rar"
+      ]
+    },
+    {
+      "title": "Jurassic Architect",
+      "uploadDate": "2026-11-24T19:38:48.000Z",
+      "fileSize": "166.48 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:39904ccaeb41478b3cd81e09cd656609af188e5e&dn=Jurassic.Architect.rar"
+      ]
+    },
+    {
+      "title": "NODE: PROTOCOL",
+      "uploadDate": "2026-11-24T19:38:40.000Z",
+      "fileSize": "1.22 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:728d3301891292000bb9804190bfab1463f122fa&dn=NODE.PROTOCOL.rar"
+      ]
+    },
+    {
+      "title": "DecoGear Dimensions",
+      "uploadDate": "2026-11-24T19:38:33.000Z",
+      "fileSize": "111.48 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5b0af8151cc93e11568a6da80ce2f1fd84f4d945&dn=DecoGear.Dimensions.rar"
+      ]
+    },
+    {
+      "title": "Taenera’s Offer",
+      "uploadDate": "2026-11-24T17:05:58.000Z",
+      "fileSize": "1.36 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:aca68e7ac41fc48b265d17f044e399e1f5b8002e&dn=Taeneras_Offer-FLT"
+      ]
+    },
+    {
+      "title": "8AM: The Graveyard",
+      "uploadDate": "2026-11-24T16:11:28.000Z",
+      "fileSize": "6.01 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:77329c247cf38531798b6b9fbdeaee17e138f295&dn=8AM.The.Graveyard-DOGE"
+      ]
+    },
+    {
+      "title": "Isekai Parlor Simulator GOLD",
+      "uploadDate": "2026-11-24T15:59:09.000Z",
+      "fileSize": "292.58 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:eb4baab656537326587cc72a94a049fa4118188a&dn=Isekai.Parlor.Simulator.GOLD.rar"
+      ]
+    },
+    {
+      "title": "ROZE: The Revenant of Zero Entropy",
+      "uploadDate": "2026-11-24T15:59:00.000Z",
+      "fileSize": "1.87 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:57b86b2d9c683f7d439a76b0865213e45f572642&dn=ROZE.The.Revenant.of.Zero.Entropy.rar"
+      ]
+    },
+    {
+      "title": "Bee Shrimp Aquarium",
+      "uploadDate": "2026-11-24T15:58:51.000Z",
+      "fileSize": "1.79 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b1749628baf851ed7480f611d1b93fc8827362dc&dn=Bee.Shrimp.Aquarium.rar"
+      ]
+    },
+    {
+      "title": "Leap Into Life Episode 1",
+      "uploadDate": "2026-11-24T09:19:01.000Z",
+      "fileSize": "5.81 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3fa5158b5dfda85174b3ede9b0172846cc09e367&dn=Leap.Into.Life.Episode.1.rar"
+      ]
+    },
+    {
+      "title": "EmyLiveShow Origins: Nia The Gamer Queen",
+      "uploadDate": "2026-11-24T09:19:01.000Z",
+      "fileSize": "564.90 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7eefce1065c71da6f75446b634c29786898a4603&dn=EmyLiveShow.Origins.Nia.The.Gamer.Queen.rar"
+      ]
+    },
+    {
+      "title": "Wild Weekend",
+      "uploadDate": "2026-11-24T09:18:01.000Z",
+      "fileSize": "1.08 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b0c02c4b9a73add59c3d02c62e4c9651ade9f7d0&dn=Wild.Weekend.rar"
+      ]
+    },
+    {
+      "title": "Sexhelgard: Shadow of Lust",
+      "uploadDate": "2026-11-24T09:18:01.000Z",
+      "fileSize": "2.36 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:07320cb16c5815fdec88c17228f154798d152cfc&dn=Sexhelgard.Shadow.of.Lust.rar"
+      ]
+    },
+    {
+      "title": "Cities: Skylines (v1.21.2-f5 & All DLCs)",
+      "uploadDate": "2026-11-24T08:05:54.000Z",
+      "fileSize": "9.85 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ed1d3d34c545d8bccc73029c55c997ebd71a6464&dn=Cities.Skylines.Estates.and.Escapes-RUNE"
+      ]
+    },
+    {
+      "title": "Serious Sam Fusion",
+      "uploadDate": "2026-11-24T08:02:59.000Z",
+      "fileSize": "8.76 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3439df272a7c0bfa0cfd165b6bcf08c26325d67d&dn=Serious.Sam.Fusion-RUNE"
+      ]
+    },
+    {
+      "title": "Lewd Life",
+      "uploadDate": "2026-11-23T15:58:01.000Z",
+      "fileSize": "155.48 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7661c28b01aa519ae78ed2a3a25059e50ca1b1b2&dn=Lewd.Life.rar"
+      ]
+    },
+    {
+      "title": "アパシー 鳴神学園七不思議",
+      "uploadDate": "2026-11-23T09:30:01.000Z",
+      "fileSize": "1.90 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ca246fda011da74ef5e3bb0160728621091be251&dn=%E3%82%A2%E3%83%91%E3%82%B7%E3%83%BC%20%E9%B3%B4%E7%A5%9E%E5%AD%A6%E5%9C%92%E4%B8%83%E4%B8%8D%E6%80%9D%E8%AD%B0.rar"
+      ]
+    },
+    {
+      "title": "Accident Investigator Simulator: Black Box",
+      "uploadDate": "2026-11-23T09:30:01.000Z",
+      "fileSize": "137.28 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:18af82568982b93fa1531371da3ea54e3c549b9b&dn=Accident.Investigator.Simulator.Black.Box.rar"
+      ]
+    },
+    {
+      "title": "On The Train",
+      "uploadDate": "2026-11-23T08:56:18.000Z",
+      "fileSize": "5.09 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b7113935c08def8c9e993cb70a0f82a14b5c6882&dn=On.The.Train.rar"
+      ]
+    },
+    {
+      "title": "Titheborn",
+      "uploadDate": "2026-11-23T08:56:10.000Z",
+      "fileSize": "141.40 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b6d05e29c828e9f60426d43ed9a7c0e1709fcfc3&dn=Titheborn.rar"
+      ]
+    },
+    {
+      "title": "Netherwake",
+      "uploadDate": "2026-11-23T08:56:01.000Z",
+      "fileSize": "3.60 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e9885ad8e8455ffaffa320a9ae9fff36d00b39ae&dn=Netherwake.rar"
+      ]
+    },
+    {
+      "title": "PlayASM",
+      "uploadDate": "2026-11-23T08:55:53.000Z",
+      "fileSize": "837.84 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e732eb3eec455021bc3ca952dfb641b03c069eea&dn=PlayASM.rar"
+      ]
+    },
+    {
+      "title": "The Ghost and The Phoenix",
+      "uploadDate": "2026-11-23T08:55:45.000Z",
+      "fileSize": "163.89 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:55e2bf95e73a1674daea4bdb7fdb320747c599a4&dn=The.Ghost.and.The.Phoenix.rar"
+      ]
+    },
+    {
+      "title": "Industry Unbound：无界工业",
+      "uploadDate": "2026-11-23T08:55:37.000Z",
+      "fileSize": "2.16 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:99406c769181efea51bab0034fb65439be601d45&dn=Industry.Unbound.rar"
+      ]
+    },
+    {
+      "title": "Dispatch Simulator",
+      "uploadDate": "2026-11-23T01:36:51.000Z",
+      "fileSize": "134.44 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:f566376c3031ba94173af006c7cd9499dc5f92e9&dn=Dispatch.Simulator.rar"
+      ]
+    },
+    {
+      "title": "Phantom Blade Zero",
+      "uploadDate": "2026-11-23T01:19:27.000Z",
+      "fileSize": "138.94 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:832be7e37d51bddcf7002f135ab98877fe411a2c&dn=Phantom.Blade.Zero-voices38"
+      ]
+    },
+    {
+      "title": "Sardoinky",
+      "uploadDate": "2026-11-22T20:45:02.000Z",
+      "fileSize": "53.84 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:19d2b9457070a5e4aa38dd39b18eaec324eba53f&dn=Sardoinky.rar"
+      ]
+    },
+    {
+      "title": "Underbloom",
+      "uploadDate": "2026-11-22T20:44:54.000Z",
+      "fileSize": "112.48 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:a08e0c2a49a87f8942d35b194e8f143e38e08e56&dn=Underbloom.rar"
+      ]
+    },
+    {
+      "title": "Traveloot",
+      "uploadDate": "2026-11-22T20:44:46.000Z",
+      "fileSize": "56.09 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:fae28e76a4cc292f2285f794362ca6ae9ce6cdff&dn=Traveloot.rar"
+      ]
+    },
+    {
+      "title": "Desert Cleaner",
+      "uploadDate": "2026-11-22T20:44:39.000Z",
+      "fileSize": "48.54 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b90a3b6c4c1d8a2a8ff3a71b7b9a3b74692154a4&dn=Desert.Cleaner.rar"
+      ]
+    },
+    {
+      "title": "Endless Hunter",
+      "uploadDate": "2026-11-22T20:44:30.000Z",
+      "fileSize": "6.25 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:c1595245559b244d5dcbaa679f1008a2b82ca806&dn=Endless.Hunter.rar"
+      ]
+    },
+    {
+      "title": "Chigusa’s Diary",
+      "uploadDate": "2026-11-22T20:44:22.000Z",
+      "fileSize": "111.59 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7d859d9f8de121988788c2bd8a9febe06a9db5fe&dn=Chigusas.Diary.rar"
+      ]
+    },
+    {
+      "title": "Let Me Die",
+      "uploadDate": "2026-11-22T20:44:14.000Z",
+      "fileSize": "58.08 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:70ab3407fef6c2c0e70634726d9fa8fd99cb0de6&dn=Let.Me.Die.rar"
+      ]
+    },
+    {
+      "title": "Endless Void: Idle Tower Defence",
+      "uploadDate": "2026-11-22T20:44:05.000Z",
+      "fileSize": "115.76 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:48192fc74a666d6b948dfdf2d4fe5c72a220677b&dn=Endless.Void.Idle.Tower.Defence.rar"
+      ]
+    },
+    {
+      "title": "Hello Doctor",
+      "uploadDate": "2026-11-22T20:43:18.000Z",
+      "fileSize": "322.54 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:9443666c49d2f4c6e27c50608bfa8d9cf521c3fb&dn=Hello.Doctor.rar"
+      ]
+    },
+    {
+      "title": "Zombie Police: Midsummer Unhappy New Year",
+      "uploadDate": "2026-11-22T20:43:11.000Z",
+      "fileSize": "1.35 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:6f5d7ff316e6a3c52a5a1b43eea11c64424bd8e9&dn=Zombie.Police.Midsummer.Unhappy.New.Year.rar"
+      ]
+    },
+    {
+      "title": "NebulArena",
+      "uploadDate": "2026-11-22T20:43:03.000Z",
+      "fileSize": "721.63 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ceaf58b7e0ec29952ef8c6d7c12ac55e2ef00aa0&dn=Nebularena.rar"
+      ]
+    },
+    {
+      "title": "Dice Showdown",
+      "uploadDate": "2026-11-22T20:42:55.000Z",
+      "fileSize": "56.72 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:a8f1fec6e776e5d9a30f58b082aebf8351f1fc83&dn=Dice.Showdown.rar"
+      ]
+    },
+    {
+      "title": "The Wee Pier",
+      "uploadDate": "2026-11-22T20:42:47.000Z",
+      "fileSize": "55.47 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4c645f9e97bfc995b77da68b1cdda3e0204ccceb&dn=The.Wee.Pier.rar"
+      ]
+    },
+    {
+      "title": "Etranger In the City of Doom",
+      "uploadDate": "2026-11-22T20:27:28.000Z",
+      "fileSize": "1.60 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:78d00eff2e2f6e5ffb1bc40182dc88b94fa85cd0&dn=Etranger.In.the.City.of.Doom.rar"
+      ]
+    },
+    {
+      "title": "Streetwalker Life!",
+      "uploadDate": "2026-11-22T20:27:20.000Z",
+      "fileSize": "1.50 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e290726b8a047f3c861f8c6ea3749fb06799fc3c&dn=Streetwalker.Life.rar"
+      ]
+    },
+    {
+      "title": "Siren’s Well 2",
+      "uploadDate": "2026-11-22T20:27:11.000Z",
+      "fileSize": "10.78 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:bf6c4047adc6160db9331e42fab6676bf95e2157&dn=Sirens.Well.2.rar"
+      ]
+    },
+    {
+      "title": "ZX Allstar Holdem",
+      "uploadDate": "2026-11-22T20:27:02.000Z",
+      "fileSize": "967.54 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3f647f0a46973ebca5f191da12b8a41f4c62b09d&dn=ZX.Allstar.Holdem.rar"
+      ]
+    },
+    {
+      "title": "Furious Football: Demons vs Humans",
+      "uploadDate": "2026-11-22T20:26:31.000Z",
+      "fileSize": "755.87 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:c8968950fa02e606721e45e96c613a87fc16451b&dn=Furious.Football.Demons.vs.Humans.rar"
+      ]
+    },
+    {
+      "title": "Sexy Vacation",
+      "uploadDate": "2026-11-22T20:26:23.000Z",
+      "fileSize": "1.96 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:c9c9ff17397d94bc47dde99721db566cc6ba816e&dn=Sexy.Vacation.rar"
+      ]
+    },
+    {
+      "title": "The Town of Nie",
+      "uploadDate": "2026-11-22T20:25:34.000Z",
+      "fileSize": "2.95 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:8d984dcae9f22858ba4cff0aa2f27026f0ce6130&dn=The.Town.of.Nie.rar"
+      ]
+    },
+    {
+      "title": "Timberline Factory",
+      "uploadDate": "2026-11-22T09:18:01.000Z",
+      "fileSize": "577.44 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3a9b0c09af4ba12052db7d2dce2df989dc734dbc&dn=Timberline.Factory.rar"
+      ]
+    },
+    {
+      "title": "Forsaken Lands",
+      "uploadDate": "2026-11-22T09:18:01.000Z",
+      "fileSize": "843.97 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:10a7fbe427e83cb97c57aa3e76a388f707adf7ef&dn=Forsaken.Lands.rar"
+      ]
+    },
+    {
+      "title": "Ake no Yosuga – Twilight Loop",
+      "uploadDate": "2026-11-22T09:18:01.000Z",
+      "fileSize": "1.02 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e1f68638d8aec20942f5a6a5b769478c57575a75&dn=Ake.no.Yosuga.Twilight.Loop.rar"
+      ]
+    },
+    {
+      "title": "One More Adventure",
+      "uploadDate": "2026-11-22T09:17:01.000Z",
+      "fileSize": "154.04 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6ee18c6dcd8ddef597e63105c10be5b9cfe5ab09&dn=One.More.Adventure.rar"
+      ]
+    },
+    {
+      "title": "The Curse of the Horny Ghost",
+      "uploadDate": "2026-11-22T08:55:01.000Z",
+      "fileSize": "1.45 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b8356137416ee7eea30afe8b5553aa5f55eed50b&dn=The.Curse.of.the.Horny.Ghost.rar"
+      ]
+    },
+    {
+      "title": "My Goth Waifu: Hentai Puzzle",
+      "uploadDate": "2026-11-22T08:55:01.000Z",
+      "fileSize": "160.86 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:444973bc890b17d3229c6a74addbc997d86bf536&dn=My.Goth.Waifu.Hentai.Puzzle.rar"
+      ]
+    },
+    {
+      "title": "Fuck Everything 👉👌💦",
+      "uploadDate": "2026-11-22T04:38:57.000Z",
+      "fileSize": "1.97 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:935b923a9af7ae298aecf3b9ebaad081740eb101&dn=Fuck.Everything.rar"
+      ]
+    },
+    {
+      "title": "MUV-LUV GIRLS GARDEN Mellow Days",
+      "uploadDate": "2026-11-22T04:38:49.000Z",
+      "fileSize": "354.56 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4556e53be6e08c6c74decb9ec13e64b97533bf76&dn=MUV.LUV.GIRLS.GARDEN.Mellow.Days.rar"
+      ]
+    },
+    {
+      "title": "IT THINKS! – Build Your Own GPU",
+      "uploadDate": "2026-11-22T04:38:41.000Z",
+      "fileSize": "83.68 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:33503d16f3710acbac51cdaad8d48756f0ac5c96&dn=IT.THINKS.Build.Your.Own.GPU.rar"
+      ]
+    },
+    {
+      "title": "Bamboo Ronin: The Last Cut",
+      "uploadDate": "2026-11-22T04:38:34.000Z",
+      "fileSize": "302.02 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6a41140f6c8934309172256c3f301959a0c62f22&dn=Bamboo.Ronin.The.Last.Cut.rar"
+      ]
+    },
+    {
+      "title": "Hold the Dawn",
+      "uploadDate": "2026-11-22T04:38:26.000Z",
+      "fileSize": "553.76 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ad7aa10ecc8bbbcc97e9128aab65ac5e4fcc8bfa&dn=Hold.the.Dawn.rar"
+      ]
+    },
+    {
+      "title": "Witch the Showdown",
+      "uploadDate": "2026-11-22T04:38:18.000Z",
+      "fileSize": "2.38 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:d7a7cfad7ca310218239c625e74c2bd0ae9023d5&dn=Witch.the.Showdown.rar"
+      ]
+    },
+    {
+      "title": "Gently Packed",
+      "uploadDate": "2026-11-22T04:38:11.000Z",
+      "fileSize": "90.75 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:a3f0f788ff5616874ffaa6986acbc34c396a4c67&dn=Gently.Packed.rar"
+      ]
+    },
+    {
+      "title": "Ikemen Big Bang: A Dating Game About Potentially Hot Guys",
+      "uploadDate": "2026-11-22T04:38:03.000Z",
+      "fileSize": "324.69 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4c874779adf2be8f22e4d2ccc7c8573be152fbf6&dn=Ikemen.Big.Bang.A.Dating.Game.About.Potentially.Hot.Guys.rar"
+      ]
+    },
+    {
+      "title": "Click Flip",
+      "uploadDate": "2026-11-22T04:37:56.000Z",
+      "fileSize": "41.81 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1e7df1a1988c989be7bf5f2f2787bed263eef220&dn=Click.Flip.rar"
+      ]
+    },
+    {
+      "title": "Last Bake",
+      "uploadDate": "2026-11-22T04:37:48.000Z",
+      "fileSize": "4.44 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:69adf2d8d69821397c04bea4fe85133de9a90153&dn=Last.Bake.rar"
+      ]
+    },
+    {
+      "title": "As the Lady Chooses",
+      "uploadDate": "2026-11-22T04:37:40.000Z",
+      "fileSize": "79.66 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5639458d98255eac1a18c45f8381b341680f93b4&dn=As.the.Lady.Chooses.rar"
+      ]
+    },
+    {
+      "title": "幻想郷大激突 : Touhou Impact",
+      "uploadDate": "2026-11-22T04:37:32.000Z",
+      "fileSize": "608.95 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:109b5cddeb32f60000ec21f6e0637ccb73cbdea4&dn=%E5%B9%BB%E6%83%B3%E9%83%B7%E5%A4%A7%E6%BF%80%E7%AA%81.Touhou.Impact.rar"
+      ]
+    },
+    {
+      "title": "Cake & Bake",
+      "uploadDate": "2026-11-22T04:37:25.000Z",
+      "fileSize": "73.46 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5d72f0de5869685bce2fdd9e2cc4cbc7e63c9591&dn=Cake."
+      ]
+    },
+    {
+      "title": "Crypto in a Haystack",
+      "uploadDate": "2026-11-22T04:37:16.000Z",
+      "fileSize": "640.24 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5be22ad55eecccad2269b841bcafead274d3a3a0&dn=Crypto.in.a.Haystack.rar"
+      ]
+    },
+    {
+      "title": "The Adventures of Tango Rio",
+      "uploadDate": "2026-11-21T19:38:01.000Z",
+      "fileSize": "1.70 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:6e2b2a6457088f899f1c3ddeec5021339aee583e&dn=The.Adventures.of.Tango.Rio.rar"
+      ]
+    },
+    {
+      "title": "Thunder Training Ground",
+      "uploadDate": "2026-11-21T15:58:01.000Z",
+      "fileSize": "452.47 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:d3861ef0d71ad22d83b0ce833a347b923b1cabec&dn=Thunder.Training.Ground.rar"
+      ]
+    },
+    {
+      "title": "Ribbit Ranch",
+      "uploadDate": "2026-11-21T15:58:01.000Z",
+      "fileSize": "73.88 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:835a690b7578561c4e9dcc3757cf8b912085811a&dn=Ribbit.Ranch.rar"
+      ]
+    },
+    {
+      "title": "Kritsana",
+      "uploadDate": "2026-11-21T15:58:01.000Z",
+      "fileSize": "223.11 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:260a84888ec128d9429ae7f232e85c515109cd93&dn=Kritsana.rar"
+      ]
+    },
+    {
+      "title": "Gun Goose",
+      "uploadDate": "2026-11-21T15:58:01.000Z",
+      "fileSize": "83.87 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:12f3198e099d0728da63bde76cadef40c1980ec5&dn=Gun.Goose.rar"
+      ]
+    },
+    {
+      "title": "Rock Band Simulator",
+      "uploadDate": "2026-11-21T13:35:04.000Z",
+      "fileSize": "390.47 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:48365cccf4bfa8036f298b3159558c1380a2b734&dn=Rock.Band.Simulator.rar"
+      ]
+    },
+    {
+      "title": "Rocket Scrapyard",
+      "uploadDate": "2026-11-21T13:34:56.000Z",
+      "fileSize": "374.59 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:8ad566f6041164a31e88ab26ee14dc568c21bb91&dn=Rocket.Scrapyard.rar"
+      ]
+    },
+    {
+      "title": "Warlords IV: Heroes of Etheria",
+      "uploadDate": "2026-11-21T13:34:48.000Z",
+      "fileSize": "613.52 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2ea3ae2b6bc2fdc5cef6a36afd474e63357c64a8&dn=Warlords.IV.Heroes.of.Etheria.rar"
+      ]
+    },
+    {
+      "title": "Digbound",
+      "uploadDate": "2026-11-21T13:34:41.000Z",
+      "fileSize": "722.34 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:417e09f779ef736b18ad81b44d0282e3ed949600&dn=Digbound.rar"
+      ]
+    },
+    {
+      "title": "Swarmbreaker",
+      "uploadDate": "2026-11-21T13:34:33.000Z",
+      "fileSize": "128.80 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7f5446b39a3769d5f98f9bbd4692166ec242e6f0&dn=Swarmbreaker.rar"
+      ]
+    },
+    {
+      "title": "Grand Theft Timeline",
+      "uploadDate": "2026-11-21T13:34:24.000Z",
+      "fileSize": "4.66 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:d6e28fab80e615e3c248255ce2f8b0e61cfa62d9&dn=Grand.Theft.Timeline.rar"
       ]
     }
   ]
