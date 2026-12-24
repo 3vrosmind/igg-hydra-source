@@ -1,5 +1,5 @@
 {
-  "nextPage": 196,
+  "nextPage": 208,
   "posts": {
     "https://igg-games.com/waterpark-simulator-free-download.html": {
       "title": "Waterpark Simulator (v1.1.23)",
@@ -4501,15 +4501,15 @@
       "modified": "2026-12-11T02:05:34+00:00"
     },
     "https://igg-games.com/attack-on-titan-3-a-o-t-3-free-download.html": {
-      "title": "Attack on Titan 3 / A.O.T. 3",
-      "version": null,
+      "title": "Attack on Titan 3 / A.O.T. 3 (v1.04.00)",
+      "version": "v1.04.00",
       "releaseDate": "9 Dec, 2026",
-      "uploadDate": "2026-12-07T21:28:38.000Z",
+      "uploadDate": "2026-12-24T19:31:38.000Z",
       "fileSize": "94.10 GB",
       "uris": [
         "magnet:?xt=urn:btih:d6a9da97377f2afe9856a4d6d4b1f1e5eb62493c&dn=Attack.on.Titan.3-RUNE"
       ],
-      "modified": "2026-12-16T13:25:35+00:00"
+      "modified": "2026-12-24T20:10:46+00:00"
     },
     "https://igg-games.com/unharvest-free-download.html": {
       "title": "Unharvest",
@@ -14099,9 +14099,9 @@
       "uploadDate": "2026-12-23T18:56:40.000Z",
       "fileSize": "5.08 GB",
       "uris": [
-        "magnet:?xt=urn:btih:07f3f93ad3b2b8153e9d49d0f4cd1c0393c3d0b7&dn=Jurodo.rar"
+        "magnet:?xt=urn:btih:df74c94a419a9fa64189017a57ff7c3767fe4f24&dn=Jurodo.rar"
       ],
-      "modified": "2026-12-23T18:58:32+00:00"
+      "modified": "2026-12-24T21:20:36+00:00"
     },
     "https://igg-games.com/1000000-zombies-free-download.html": {
       "title": "1,000,000 Zombies",
@@ -18315,29 +18315,1230 @@
         "magnet:?xt=urn:btih:2386fe511817b03a4664b6cb83b0d595fc265711&dn=Airport.Contraband.rar"
       ],
       "modified": "2026-12-01T05:22:56+00:00"
+    },
+    "https://igg-games.com/dragon-ball-7558184325-xenoverse-2-free-download.html": {
+      "title": "DRAGON BALL XENOVERSE 2 (v1.27.00 & All DLCs)",
+      "version": "v1.27.00",
+      "releaseDate": "27 Oct, 2016",
+      "uploadDate": "2026-12-24T19:30:18.000Z",
+      "fileSize": "33.04 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:0a2f130b58ae8c11aad0eb6c41894e64cf3ee0cd&dn=Dragon.Ball.Xenoverse.2.Future.Saga.Chapter.4-RUNE"
+      ],
+      "modified": "2026-12-24T20:11:03+00:00"
+    },
+    "https://igg-games.com/terminal-madness-revelations-free-download.html": {
+      "title": "Terminal Madness – Revelations",
+      "version": null,
+      "releaseDate": "14 Dec, 2026",
+      "uploadDate": "2026-12-24T19:29:55.000Z",
+      "fileSize": "1.20 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:1b8b1e2f857edd23d6fe8ee39303e05be145e394&dn=Terminal.Madness.Revelations.rar"
+      ],
+      "modified": "2026-12-24T19:44:20+00:00"
+    },
+    "https://igg-games.com/skyfleet-war-free-download.html": {
+      "title": "Skyfleet War",
+      "version": null,
+      "releaseDate": "23 Dec, 2026",
+      "uploadDate": "2026-12-24T19:29:48.000Z",
+      "fileSize": "208.69 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4fc50545c94afe040d2c13ffa29bc82f436c1280&dn=Skyfleet.War.rar"
+      ],
+      "modified": "2026-12-24T19:44:32+00:00"
+    },
+    "https://igg-games.com/breeder-protocol-free-download.html": {
+      "title": "Breeder Protocol",
+      "version": null,
+      "releaseDate": "10 Dec, 2026",
+      "uploadDate": "2026-12-24T19:29:40.000Z",
+      "fileSize": "751.80 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b435bb4add40ec9dade72556afa4f4a418bdc933&dn=Breeder.Protocol.rar"
+      ],
+      "modified": "2026-12-24T19:44:57+00:00"
+    },
+    "https://igg-games.com/everspace-115913471-2-free-download.html": {
+      "title": "EVERSPACE 2 (v1.5.57528 & All DLCs)",
+      "version": "v1.5.57528",
+      "releaseDate": "6 Apr, 2023",
+      "uploadDate": "2026-10-28T19:33:38.000Z",
+      "fileSize": "35.11 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:f99c25a0a34c8b79fe58a2485809a3ab2542090e&dn=EVERSPACE.2.Complete.Edition-RUNE"
+      ],
+      "modified": "2026-10-28T19:52:01+00:00"
+    },
+    "https://igg-games.com/session-skate-860326357-sim-free-download-2.html": {
+      "title": "Session: Skate Sim (v1.0.6.49 & All DLCs)",
+      "version": "v1.0.6.49",
+      "releaseDate": "28 Oct, 2026",
+      "uploadDate": "2026-10-28T19:32:15.000Z",
+      "fileSize": "7.28 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:1fd920fa8bcd4386000a590c9a076287a3223892&dn=Session.Skate.Sim.Barcelona-RUNE"
+      ],
+      "modified": "2026-10-28T19:52:04+00:00"
+    },
+    "https://igg-games.com/anomalith-free-download.html": {
+      "title": "ANOMALITH",
+      "version": null,
+      "releaseDate": "28 Oct, 2026",
+      "uploadDate": "2026-10-28T19:25:31.000Z",
+      "fileSize": "20.31 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:9dd6672e6ea9b139cdd779e3573745c1f3deae8c&dn=ANOMALITH-RUNE"
+      ],
+      "modified": "2026-10-28T19:25:31+00:00"
+    },
+    "https://igg-games.com/monster-hatcher-free-download.html": {
+      "title": "Monster Hatcher",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-28T10:37:09.000Z",
+      "fileSize": "73.08 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:85ac577d80994ff9fc77a0c7a6d13d251bf5f980&dn=Monster.Hatcher.rar"
+      ],
+      "modified": "2026-10-28T10:39:44+00:00"
+    },
+    "https://igg-games.com/tidy-farm-free-download.html": {
+      "title": "Tidy Farm",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-28T10:37:01.000Z",
+      "fileSize": "312.28 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:774c5452be1bff76b46bf284c41c9c78044f51e8&dn=Tidy.Farm.rar"
+      ],
+      "modified": "2026-10-28T10:39:38+00:00"
+    },
+    "https://igg-games.com/vampys-big-day-free-download.html": {
+      "title": "Vampy’s Big Day",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-28T10:36:18.000Z",
+      "fileSize": "42.70 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6919a035ffa28e6e1d6c730d4f90ad468b2b5f27&dn=Vampys.Big.Day.rar"
+      ],
+      "modified": "2026-10-28T10:39:32+00:00"
+    },
+    "https://igg-games.com/tcg-card-chaos-free-download.html": {
+      "title": "TCG Card Chaos",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-28T10:36:09.000Z",
+      "fileSize": "1.63 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:fc329a35d1a1e203aec5c9f143e4804cbceaf38c&dn=TCG.Card.Chaos.rar"
+      ],
+      "modified": "2026-10-28T10:39:24+00:00"
+    },
+    "https://igg-games.com/the-horde-of-gorak-free-download.html": {
+      "title": "The Horde of Gorak",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-28T10:36:01.000Z",
+      "fileSize": "65.22 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1734d77616a917be99e7dd3081bf375c493a52f9&dn=The.Horde.of.Gorak.rar"
+      ],
+      "modified": "2026-10-28T10:39:19+00:00"
+    },
+    "https://igg-games.com/bennys-backrooms-free-download.html": {
+      "title": "Benny’s Backrooms",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-28T10:35:53.000Z",
+      "fileSize": "3.35 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:a3b646b9131047fda09544ac241c7d163a4ffa6d&dn=Bennys.Backrooms.rar"
+      ],
+      "modified": "2026-10-28T10:39:12+00:00"
+    },
+    "https://igg-games.com/tidy-arcana-free-download.html": {
+      "title": "Tidy Arcana",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-28T10:35:44.000Z",
+      "fileSize": "172.94 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:672641f90b68a4bc69d3139805736e41582425be&dn=Tidy.Arcana.rar"
+      ],
+      "modified": "2026-10-28T10:39:06+00:00"
+    },
+    "https://igg-games.com/dimenshot-free-download.html": {
+      "title": "Dimenshot",
+      "version": null,
+      "releaseDate": "16 Oct, 2026",
+      "uploadDate": "2026-10-28T10:35:36.000Z",
+      "fileSize": "395.87 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:13435506365942fbaa671554ac9e5a7748826107&dn=Dimenshot.rar"
+      ],
+      "modified": "2026-10-28T10:38:58+00:00"
+    },
+    "https://igg-games.com/airplane-flight-simulator-evo-free-download.html": {
+      "title": "Airplane Flight Simulator : EVO",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-10-28T10:35:27.000Z",
+      "fileSize": "2.07 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:00b282c4b7a1422566a868e587d758d59211fe13&dn=Airplane.Flight.Simulator.EVO.rar"
+      ],
+      "modified": "2026-10-28T10:38:52+00:00"
+    },
+    "https://igg-games.com/exhibition-of-the-heart-free-download.html": {
+      "title": "Exhibition of the Heart",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-28T01:22:01.000Z",
+      "fileSize": "887.22 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e4635ab32d4f6b7fed2d5b5ea217c71443978f90&dn=Exhibition.of.the.Heart.rar"
+      ],
+      "modified": "2026-10-29T01:33:05+00:00"
+    },
+    "https://igg-games.com/farming-simulator-25-free-download.html": {
+      "title": "Farming Simulator 25 (v1.25.0.0 & All DLCs)",
+      "version": "v1.25.0.0",
+      "releaseDate": "12 Nov, 2024",
+      "uploadDate": "2026-10-28T00:56:41.000Z",
+      "fileSize": "39.06 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:1219a588dd2d6fd14f8f7e2f56629d02b60ac2c9&dn=Farming.Simulator.25.Beans.and.Alpacas-RUNE"
+      ],
+      "modified": "2026-10-28T22:14:58+00:00"
+    },
+    "https://igg-games.com/steam-iron-battle-of-port-arthur-free-download.html": {
+      "title": "Steam & Iron. Battle of Port Arthur",
+      "version": null,
+      "releaseDate": "7 Oct, 2026",
+      "uploadDate": "2026-10-27T23:38:01.000Z",
+      "fileSize": "1.10 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:03c53869ac1916f2dbe5619a5d12c0269cf9dc04&dn=Steam.Iron.Battle.of.Port.Arthur.rar"
+      ],
+      "modified": "2026-10-29T23:51:27+00:00"
+    },
+    "https://igg-games.com/crazy-city-golf-free-download.html": {
+      "title": "Crazy City Golf",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T23:38:01.000Z",
+      "fileSize": "112.14 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2d9b62cd671216978f98a3a9ecb6b296d51befd3&dn=Crazy.City.Golf.rar"
+      ],
+      "modified": "2026-10-29T23:51:14+00:00"
+    },
+    "https://igg-games.com/laser-lode-free-download.html": {
+      "title": "Laser Lode",
+      "version": null,
+      "releaseDate": "25 Oct, 2026",
+      "uploadDate": "2026-10-27T23:38:01.000Z",
+      "fileSize": "40.34 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6ade7117d77f42ac20e984a9b3e34ed4f7a96eb0&dn=Laser.Lode.rar"
+      ],
+      "modified": "2026-10-29T23:51:01+00:00"
+    },
+    "https://igg-games.com/teach-shes-really-mad-free-download.html": {
+      "title": "Teach, She’s Really Mad!",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T23:38:01.000Z",
+      "fileSize": "221.68 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:d1ab58f87921eeffe744f97022956a46d44a2c8c&dn=Teach.Shes.Really.Mad.rar"
+      ],
+      "modified": "2026-10-29T23:50:48+00:00"
+    },
+    "https://igg-games.com/airport-mania-first-flight-free-download.html": {
+      "title": "Airport Mania: First Flight",
+      "version": null,
+      "releaseDate": "5 Jun, 2026",
+      "uploadDate": "2026-10-27T23:38:01.000Z",
+      "fileSize": "47.79 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1e5a03b79a47ab6ce4b2af7a82c237ecc1ebf811&dn=Airport.Mania.First.Flight.rar"
+      ],
+      "modified": "2026-10-29T23:50:34+00:00"
+    },
+    "https://igg-games.com/arabian-gulf-free-download.html": {
+      "title": "Arabian Gulf",
+      "version": null,
+      "releaseDate": "30 May, 2025",
+      "uploadDate": "2026-10-27T23:37:01.000Z",
+      "fileSize": "1.81 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:556ad03703b1960598231a17e9f626d01169aa69&dn=Arabian.Gulf.rar"
+      ],
+      "modified": "2026-10-29T23:50:19+00:00"
+    },
+    "https://igg-games.com/cube-full-of-mines-free-download.html": {
+      "title": "Cube Full of Mines",
+      "version": null,
+      "releaseDate": "12 Sep, 2018",
+      "uploadDate": "2026-10-27T23:37:01.000Z",
+      "fileSize": "288.53 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2d4ee4b9ac954e1d97a436d9566871b76ff7f46d&dn=Cube.Full.of.Mines.rar"
+      ],
+      "modified": "2026-10-29T23:50:08+00:00"
+    },
+    "https://igg-games.com/pixel-shooter-free-download.html": {
+      "title": "Pixel Shooter",
+      "version": null,
+      "releaseDate": "3 Jul, 2017",
+      "uploadDate": "2026-10-27T23:37:01.000Z",
+      "fileSize": "72.45 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3ed56c2f2c3c439659ee20dface1fddeef764771&dn=Pixel.Shooter.rar"
+      ],
+      "modified": "2026-10-29T23:49:56+00:00"
+    },
+    "https://igg-games.com/virtue-and-a-sledgehammer-free-download.html": {
+      "title": "Virtue and a Sledgehammer",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T21:46:04.000Z",
+      "fileSize": "3.81 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:4e29bee96450c712d947d02fe9cb8b83d471f048&dn=Virtue.and.a.Sledgehammer-RUNE"
+      ],
+      "modified": "2026-10-27T21:46:04+00:00"
+    },
+    "https://igg-games.com/shreddead-free-download.html": {
+      "title": "ShredDead",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T18:03:03.000Z",
+      "fileSize": "131.29 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ddd9b257ed3e24c60b4b12814c5f8d4f81573f1a&dn=Shreddead.rar"
+      ],
+      "modified": "2026-12-01T05:22:53+00:00"
+    },
+    "https://igg-games.com/pao-pao-free-download.html": {
+      "title": "PAO PAO",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T18:02:47.000Z",
+      "fileSize": "3.95 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:c07a10b589fe378467da440a38c20f288faecb76&dn=PAO.PAO.rar"
+      ],
+      "modified": "2026-12-01T05:22:50+00:00"
+    },
+    "https://igg-games.com/remothered-red-nuns-legacy-free-download.html": {
+      "title": "Remothered: Red Nun’s Legacy",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T18:00:12.000Z",
+      "fileSize": "41.25 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:bd3a1134051e3c7098af0fed0d6a6821915bd275&dn=Remothered.Red.Nuns.Legacy-RUNE"
+      ],
+      "modified": "2026-10-27T18:04:06+00:00"
+    },
+    "https://igg-games.com/the-boss-gangster-criminal-empire-free-download.html": {
+      "title": "The Boss Gangster: Criminal Empire (v1.2.1)",
+      "version": "v1.2.1",
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T18:00:01.000Z",
+      "fileSize": "1.67 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:67646d18238f75d599e443817819d62a29002eb5&dn=The.Boss.Gangster.Criminal.Empire-RUNE"
+      ],
+      "modified": "2026-12-24T20:04:21+00:00"
+    },
+    "https://igg-games.com/sort-the-bunnies-free-download.html": {
+      "title": "Sort The Bunnies",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T17:59:08.000Z",
+      "fileSize": "449.75 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3f33eede0540885b9cf368e0292237feb3cf680f&dn=Sort.The.Bunnies.rar"
+      ],
+      "modified": "2026-10-27T23:12:25+00:00"
+    },
+    "https://igg-games.com/desolus-free-download.html": {
+      "title": "DESOLUS",
+      "version": null,
+      "releaseDate": "15 Oct, 2026",
+      "uploadDate": "2026-10-27T17:57:53.000Z",
+      "fileSize": "990.64 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2cbf9e1c88abde5cf69c2feb0bd1cd994ee1559f&dn=DESOLUS.rar"
+      ],
+      "modified": "2026-10-27T23:13:04+00:00"
+    },
+    "https://igg-games.com/silver-valley-screams-free-download.html": {
+      "title": "Silver Valley Screams",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T17:56:45.000Z",
+      "fileSize": "1.89 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ab9a2a5a76cfa9b7aa3ee44b60169c3a0c848555&dn=Silver.Valley.Screams.rar"
+      ],
+      "modified": "2026-10-27T23:13:21+00:00"
+    },
+    "https://igg-games.com/culdcept-begins-free-download.html": {
+      "title": "Culdcept BEGINS",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T17:56:37.000Z",
+      "fileSize": "2.13 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e68302e6eafed9d3e9b4f927e6696fced5a5a37b&dn=Culdcept.BEGINS.rar"
+      ],
+      "modified": "2026-12-01T05:22:49+00:00"
+    },
+    "https://igg-games.com/coal-duty-free-download.html": {
+      "title": "Coal Duty",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T17:56:28.000Z",
+      "fileSize": "1.95 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:2ab3a4b14af721121eb1e5cb8392dda250628677&dn=Coal.Duty.rar"
+      ],
+      "modified": "2026-10-27T17:58:25+00:00"
+    },
+    "https://igg-games.com/situation-succ-inn-elysium-free-download.html": {
+      "title": "Situation Succ: Inn Elysium",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T17:56:17.000Z",
+      "fileSize": "17.71 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:307455f38726e547028716fa6d88443c55bbfb7a&dn=Situation.Succ.Inn.Elysium.rar"
+      ],
+      "modified": "2026-10-27T17:58:32+00:00"
+    },
+    "https://igg-games.com/faithfarer-the-cathedral-free-download.html": {
+      "title": "Faithfarer: The Cathedral",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T17:56:08.000Z",
+      "fileSize": "42.66 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:8f274e35b9ab55f9fe290298184c0280a136d65b&dn=Faithfarer.The.Cathedral.rar"
+      ],
+      "modified": "2026-10-27T17:58:38+00:00"
+    },
+    "https://igg-games.com/dog-man-bark-in-action-free-download.html": {
+      "title": "Dog Man: Bark in Action",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T16:53:53.000Z",
+      "fileSize": "1.58 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e0f33aac07d227a4eb58545037959850859e3550&dn=Dog.Man.Bark.in.Action-RUNE"
+      ],
+      "modified": "2026-10-27T17:02:19+00:00"
+    },
+    "https://igg-games.com/from-space-free-download.html": {
+      "title": "From Space (v1.6.2337 & All DLCs)",
+      "version": "v1.6.2337",
+      "releaseDate": "3 Nov, 2022",
+      "uploadDate": "2026-10-27T14:54:04.000Z",
+      "fileSize": "3.41 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:29f72feece44119d6dce3250e253b2f84744b6fa&dn=From.Space.Revival-RUNE"
+      ],
+      "modified": "2026-12-17T12:40:30+00:00"
+    },
+    "https://igg-games.com/mutant-football-league-2-free-download.html": {
+      "title": "Mutant Football League 2 (v2026.10.27 & All DLCs)",
+      "version": "v2026.10.27",
+      "releaseDate": "10 Dec, 2025",
+      "uploadDate": "2026-10-27T14:00:35.000Z",
+      "fileSize": "6.94 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:c5f06507f8018dce913670fd7b613ca106001008&dn=Mutant.Football.League.2.GWAR.Antarctica.Scumdogs-RUNE"
+      ],
+      "modified": "2026-10-27T14:44:33+00:00"
+    },
+    "https://igg-games.com/magical-girl-er-free-download.html": {
+      "title": "Magical Girl ER",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T11:00:39.000Z",
+      "fileSize": "441.64 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:61b1948022c0c57f2ada2b01a000dd19802f6609&dn=Magical.Girl.ER.rar"
+      ],
+      "modified": "2026-10-27T11:05:28+00:00"
+    },
+    "https://igg-games.com/divine-frequency-free-download.html": {
+      "title": "Divine Frequency",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T11:00:31.000Z",
+      "fileSize": "912.36 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ddfdd122c5b10b40d7bed9568a3a8eff65abe97e&dn=Divine.Frequency.rar"
+      ],
+      "modified": "2026-10-27T11:05:34+00:00"
+    },
+    "https://igg-games.com/memeticbox-free-download.html": {
+      "title": "MemeticBox",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T11:00:23.000Z",
+      "fileSize": "46.80 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5c8ea00ac797392406902f64faf1514cd1864362&dn=Memetic.Box.rar"
+      ],
+      "modified": "2026-10-27T11:05:46+00:00"
+    },
+    "https://igg-games.com/the-mailroom-free-download.html": {
+      "title": "The Mailroom",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T11:00:15.000Z",
+      "fileSize": "336.05 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e732c676b28fe64f8261e8d7a5f5a01bbc5cfb20&dn=The.Mailroom.rar"
+      ],
+      "modified": "2026-10-27T11:05:40+00:00"
+    },
+    "https://igg-games.com/idle-dungeon-endless-expedition-free-download.html": {
+      "title": "Idle Dungeon: Endless Expedition",
+      "version": null,
+      "releaseDate": "14 Oct, 2026",
+      "uploadDate": "2026-10-27T11:00:01.000Z",
+      "fileSize": "222.29 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:dee905dea140369243a3c80bc26ffd52dddef9be&dn=Idle.Dungeon.Endless.Expedition.rar"
+      ],
+      "modified": "2026-10-27T11:05:53+00:00"
+    },
+    "https://igg-games.com/night-plane-free-download.html": {
+      "title": "Night Plane",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:53.000Z",
+      "fileSize": "1.65 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:813f845f5415b0140c830226791fac372c5e48a7&dn=Night.Plane.rar"
+      ],
+      "modified": "2026-10-27T11:05:59+00:00"
+    },
+    "https://igg-games.com/veyora-free-download.html": {
+      "title": "Veyora",
+      "version": null,
+      "releaseDate": "25 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:45.000Z",
+      "fileSize": "6.90 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ff70ed7b04175630b3bc33528e79a846efe35f5c&dn=Veyora.rar"
+      ],
+      "modified": "2026-10-27T11:06:05+00:00"
+    },
+    "https://igg-games.com/ecstatica-free-download.html": {
+      "title": "Ecstatica",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:38.000Z",
+      "fileSize": "1.37 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b6547fb683c4d0d83c59e3623d025c95de28401e&dn=Ecstatica.rar"
+      ],
+      "modified": "2026-10-27T11:06:18+00:00"
+    },
+    "https://igg-games.com/ecstatica-ii-free-download.html": {
+      "title": "Ecstatica II",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:30.000Z",
+      "fileSize": "3.10 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:58955af0edb4823e45f29c49c5f214da34c4ff81&dn=Ecstatica.II.rar"
+      ],
+      "modified": "2026-10-27T11:06:11+00:00"
+    },
+    "https://igg-games.com/last-house-standing-free-download.html": {
+      "title": "Last House Standing",
+      "version": null,
+      "releaseDate": "24 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:22.000Z",
+      "fileSize": "35.50 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:25de08b993cda69980d5c0f27a2ffa60d66e25c7&dn=Last.House.Standing.rar"
+      ],
+      "modified": "2026-10-27T11:06:25+00:00"
+    },
+    "https://igg-games.com/kickoff-free-download.html": {
+      "title": "KickOff",
+      "version": null,
+      "releaseDate": "25 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:13.000Z",
+      "fileSize": "3.43 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:0727b8fea39157a079759bf1a64f8bc8d85ca141&dn=KickOff.rar"
+      ],
+      "modified": "2026-10-27T11:06:30+00:00"
+    },
+    "https://igg-games.com/reel-to-the-stars-free-download.html": {
+      "title": "Reel to the Stars",
+      "version": null,
+      "releaseDate": "25 Oct, 2026",
+      "uploadDate": "2026-10-27T10:59:05.000Z",
+      "fileSize": "74.64 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:517d1475516f618dfb8e14e15f3ce6fd1e25142b&dn=Reel.to.the.Stars.rar"
+      ],
+      "modified": "2026-10-27T11:06:36+00:00"
+    },
+    "https://igg-games.com/oval-office-tidy-up-free-download.html": {
+      "title": "Oval Office Tidy Up",
+      "version": null,
+      "releaseDate": "20 Oct, 2026",
+      "uploadDate": "2026-10-27T10:58:56.000Z",
+      "fileSize": "560.86 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7c035ddf6e4429e675fe37bc279dcb32a45ede85&dn=Oval.Office.Tidy.Up.rar"
+      ],
+      "modified": "2026-10-27T11:06:42+00:00"
+    },
+    "https://igg-games.com/parasite-free-download.html": {
+      "title": "Parasite",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T06:29:08.000Z",
+      "fileSize": "831.77 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:134640e2c2757975ec05e282b931c11d4a848792&dn=Parasite-TENOKE"
+      ],
+      "modified": "2026-10-27T06:29:08+00:00"
+    },
+    "https://igg-games.com/selkies-salvageco-free-download.html": {
+      "title": "Selkie’s Salvage&Co.",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T01:24:02.000Z",
+      "fileSize": "82.23 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1b00bf2fe456569cc7dc9a5113ebcf2809459fbd&dn=Selkies.Salvage.Co.rar"
+      ],
+      "modified": "2026-10-29T12:27:52+00:00"
+    },
+    "https://igg-games.com/where-is-my-pet-free-download.html": {
+      "title": "Where is My Pet?",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T01:23:54.000Z",
+      "fileSize": "145.01 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ddc12c639e37fab5c03591b416bf5e2528738f72&dn=Where.is.My.Pet.rar"
+      ],
+      "modified": "2026-10-29T12:27:41+00:00"
+    },
+    "https://igg-games.com/deep-frost-free-download.html": {
+      "title": "Deep Frost",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T01:23:46.000Z",
+      "fileSize": "118.41 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:678c660e0a1c529acbadbd947d69ce4ef4940589&dn=Deep.Frost.rar"
+      ],
+      "modified": "2026-10-29T12:27:39+00:00"
+    },
+    "https://igg-games.com/cosplaying-in-costalia-the-tororo-sisters-free-download.html": {
+      "title": "Cosplaying in Costalia: The Tororo Sisters!",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T01:23:38.000Z",
+      "fileSize": "4.61 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:2bcfbbbe487e59e0d79dd1dc33a49a1a9fad7c04&dn=Cosplaying.in.Costalia.The.Tororo.Sisters.rar"
+      ],
+      "modified": "2026-10-29T12:27:36+00:00"
+    },
+    "https://igg-games.com/project-android-free-download.html": {
+      "title": "Project Android",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T01:23:30.000Z",
+      "fileSize": "360.46 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:440367c3e29134a84d60e0c6dea385333d9d5239&dn=Project.Android.rar"
+      ],
+      "modified": "2026-10-29T12:27:28+00:00"
+    },
+    "https://igg-games.com/miss-sasami-is-losing-her-mind-free-download.html": {
+      "title": "Miss Sasami is Losing Her Mind!",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-27T01:23:22.000Z",
+      "fileSize": "618.21 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6bed46a6a41b14cf14a14dee4d6a17072378bd10&dn=Miss.Sasami.is.Losing.Her.Mind.rar"
+      ],
+      "modified": "2026-10-29T12:27:33+00:00"
+    },
+    "https://igg-games.com/color-fear-free-download.html": {
+      "title": "Color Fear",
+      "version": null,
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-27T01:23:13.000Z",
+      "fileSize": "22.73 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:39f534eb533e6ef5078a9a410148e0bc97098b18&dn=Color.Fear.rar"
+      ],
+      "modified": "2026-10-29T12:27:31+00:00"
+    },
+    "https://igg-games.com/speedway-club-manager-26-free-download.html": {
+      "title": "Speedway Club Manager 26",
+      "version": null,
+      "releaseDate": "30 Sep, 2026",
+      "uploadDate": "2026-10-27T01:21:41.000Z",
+      "fileSize": "1.62 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:38545b6a7cb9ba670ed01e575ee16a5715c65886&dn=Speedway.Club.Manager.26.rar"
+      ],
+      "modified": "2026-10-27T01:24:55+00:00"
+    },
+    "https://igg-games.com/route-48-free-download.html": {
+      "title": "Route 48",
+      "version": null,
+      "releaseDate": "12 Oct, 2026",
+      "uploadDate": "2026-10-27T01:21:33.000Z",
+      "fileSize": "5.80 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:aa6098b69325f2011a7cb0d4ced6c303230122df&dn=Route.48.rar"
+      ],
+      "modified": "2026-10-27T01:25:12+00:00"
+    },
+    "https://igg-games.com/date-or-destiny-kiss-or-miss-free-download.html": {
+      "title": "Date or Destiny : Kiss or Miss",
+      "version": null,
+      "releaseDate": "27 Jun, 2025",
+      "uploadDate": "2026-10-26T23:08:01.000Z",
+      "fileSize": "14.50 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:1df4e69cc2f06b75781c6be1e006cca13ec0dec5&dn=Date.or.Destiny.Kiss.or.Miss.rar"
+      ],
+      "modified": "2026-10-27T23:17:32+00:00"
+    },
+    "https://igg-games.com/hubble-bubble-free-download.html": {
+      "title": "Hubble Bubble",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T22:02:57.000Z",
+      "fileSize": "121.53 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:d4b1ed5fcc523a93f0e283f10c944c9e1a62f435&dn=Hubble.Bubble.rar"
+      ],
+      "modified": "2026-10-26T22:05:38+00:00"
+    },
+    "https://igg-games.com/the-last-camp-dawn-free-download.html": {
+      "title": "The Last Camp : Dawn",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T22:02:49.000Z",
+      "fileSize": "5.06 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:2089eb627a8af40edadcbdeb0c27014e13851709&dn=The.Last.Camp.Dawn.rar"
+      ],
+      "modified": "2026-10-26T22:10:32+00:00"
+    },
+    "https://igg-games.com/stygian-outer-gods-free-download.html": {
+      "title": "Stygian: Outer Gods (v20261030)",
+      "version": "v20261030",
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-26T19:12:01.000Z",
+      "fileSize": "12.67 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:44e6b9fff7bc14bb5f5743744e786e47533a8baf&dn=Stygian.Outer.Gods-RUNE"
+      ],
+      "modified": "2026-12-22T03:02:37+00:00"
+    },
+    "https://igg-games.com/nightmare-frontier-free-download-2.html": {
+      "title": "Nightmare Frontier (v1.1.0.1814)",
+      "version": "v1.1.0.1814",
+      "releaseDate": "26 Oct, 2026",
+      "uploadDate": "2026-10-26T15:30:27.000Z",
+      "fileSize": "5.63 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:0b30cbbc2a9cbd4aab063da56e90c6086b3e3a17&dn=Nightmare.Frontier.Wicked.Harvest-RUNE"
+      ],
+      "modified": "2026-10-26T15:35:59+00:00"
+    },
+    "https://igg-games.com/squirt-game-%f0%9f%92%a6-free-download.html": {
+      "title": "SQUIRT GAME 💦",
+      "version": null,
+      "releaseDate": "24 Oct, 2026",
+      "uploadDate": "2026-10-26T10:25:46.000Z",
+      "fileSize": "953.79 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:86658c0fde1f96510d4fefa3a0a485e91417d2da&dn=SQUIRT.GAME.rar"
+      ],
+      "modified": "2026-10-26T11:05:43+00:00"
+    },
+    "https://igg-games.com/one-week-away-free-download.html": {
+      "title": "One Week Away",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:25:38.000Z",
+      "fileSize": "1.80 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:087ec1ad3ee7c61e555c7b47fe6f729fa27d9a76&dn=One.Week.Away.rar"
+      ],
+      "modified": "2026-10-26T11:06:01+00:00"
+    },
+    "https://igg-games.com/tidy-up-the-backrooms-free-download.html": {
+      "title": "Tidy Up The Backrooms",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:25:29.000Z",
+      "fileSize": "1.81 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e196f3813913b690604ec0a427da2d4458ff9d36&dn=Tidy.Up.The.Backrooms.rar"
+      ],
+      "modified": "2026-10-26T11:06:09+00:00"
+    },
+    "https://igg-games.com/the-phone-from-another-world-my-first-love-free-download.html": {
+      "title": "The Phone from Another World: My First Love",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:25:21.000Z",
+      "fileSize": "1.41 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:cdc2c3d4742ddc19d29ed3ff01acb07cf80747a7&dn=The.Phone.from.Another.World.My.First.Love.rar"
+      ],
+      "modified": "2026-10-26T11:06:15+00:00"
+    },
+    "https://igg-games.com/empty-the-lake-free-download.html": {
+      "title": "Empty The Lake!",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:25:13.000Z",
+      "fileSize": "1.28 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3737c4468c079882ba6fe3762dc14cd0bfc651ba&dn=Empty.The.Lake.rar"
+      ],
+      "modified": "2026-10-26T11:05:53+00:00"
+    },
+    "https://igg-games.com/thanks-light-free-download.html": {
+      "title": "THANKS, LIGHT.",
+      "version": null,
+      "releaseDate": "14 Oct, 2026",
+      "uploadDate": "2026-10-26T10:25:05.000Z",
+      "fileSize": "7.39 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:5793a6a9c2d1e7b9d539c1b569cc2f12c5c1577e&dn=THANKS.LIGHT.rar"
+      ],
+      "modified": "2026-10-26T11:06:22+00:00"
+    },
+    "https://igg-games.com/orbital-madness-free-download.html": {
+      "title": "Orbital Madness",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:57.000Z",
+      "fileSize": "117.68 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b524b9d0207e40119d4345f7eb33c8de12a5a32b&dn=Orbital.Madness.rar"
+      ],
+      "modified": "2026-10-26T11:06:28+00:00"
+    },
+    "https://igg-games.com/polda-5-5-free-download.html": {
+      "title": "Polda 5.5",
+      "version": null,
+      "releaseDate": "9 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:48.000Z",
+      "fileSize": "730.51 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1b13dbed3f4c2c4ce241e8eccbcb1d0ca3c1f794&dn=Polda.5.5.rar"
+      ],
+      "modified": "2026-10-26T11:06:34+00:00"
+    },
+    "https://igg-games.com/sword-flinger-free-download.html": {
+      "title": "SWORD FLINGER",
+      "version": null,
+      "releaseDate": "14 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:39.000Z",
+      "fileSize": "187.53 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:14c60458133b216c8efccadf28c0304413ed7602&dn=SWORD.FLINGER.rar"
+      ],
+      "modified": "2026-10-26T11:06:40+00:00"
+    },
+    "https://igg-games.com/sex-fast-food-free-download.html": {
+      "title": "Sex & Fast Food",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:31.000Z",
+      "fileSize": "2.56 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:0d4a25783fe442931d84abd9a0c1f628cacc62b9&dn=Sex."
+      ],
+      "modified": "2026-10-26T11:06:49+00:00"
+    },
+    "https://igg-games.com/the-woodman-free-download.html": {
+      "title": "The Woodman",
+      "version": null,
+      "releaseDate": "16 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:23.000Z",
+      "fileSize": "64.82 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:aae8ba6242f15072f33e4d3ae20c462c485709a9&dn=The.Woodman.rar"
+      ],
+      "modified": "2026-10-26T11:06:55+00:00"
+    },
+    "https://igg-games.com/tcg-fantasy-card-collection-free-download.html": {
+      "title": "TCG: FANTASY Card Collection",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:15.000Z",
+      "fileSize": "513.82 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6ea2d15b31c88c2617dc7c893de029b2c0f3eb73&dn=TCG.FANTASY.Card.Collection.rar"
+      ],
+      "modified": "2026-10-26T11:07:02+00:00"
+    },
+    "https://igg-games.com/sex-novel-cuckold-and-hotwife-free-download.html": {
+      "title": "Sex Novel – Cuckold and Hotwife",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:24:07.000Z",
+      "fileSize": "455.73 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3aabd4b72b8ad635f12fdf14235a2f8865de21aa&dn=Sex.Novel.Cuckold.and.Hotwife.rar"
+      ],
+      "modified": "2026-10-26T11:07:09+00:00"
+    },
+    "https://igg-games.com/lust-of-rome-free-download.html": {
+      "title": "Lust of Rome",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:57.000Z",
+      "fileSize": "1.43 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:527dbbfeb94d7bf72775b2b5a026cbf381457d18&dn=Lust.of.Rome.rar"
+      ],
+      "modified": "2026-10-26T11:07:16+00:00"
+    },
+    "https://igg-games.com/loop-one-done-free-download.html": {
+      "title": "Loop One: Done",
+      "version": null,
+      "releaseDate": "5 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:49.000Z",
+      "fileSize": "541.30 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e3dc71d176d5201b519e74e117e39b34f2c8666e&dn=Loop.One.Done.rar"
+      ],
+      "modified": "2026-10-26T11:07:22+00:00"
+    },
+    "https://igg-games.com/my-own-neko-girl-harem-free-download.html": {
+      "title": "My Own Neko Girl Harem",
+      "version": null,
+      "releaseDate": "16 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:41.000Z",
+      "fileSize": "1.61 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:4cb376deb8e66810c682820d864b78f3ad5a5f13&dn=My.Own.Neko.Girl.Harem.rar"
+      ],
+      "modified": "2026-10-26T11:07:30+00:00"
+    },
+    "https://igg-games.com/hyperfight-2-free-download.html": {
+      "title": "HYPERFIGHT 2",
+      "version": null,
+      "releaseDate": "12 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:33.000Z",
+      "fileSize": "235.45 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ecf9afb480ba00922c9ebcaa1d7e612015299036&dn=HYPERFIGHT.2.rar"
+      ],
+      "modified": "2026-10-26T11:07:38+00:00"
+    },
+    "https://igg-games.com/the-31st-student-free-download.html": {
+      "title": "The 31st Student",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:25.000Z",
+      "fileSize": "1003.43 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:0a36c2f0d31f7c0145457474980d4edf7c87cced&dn=The.31st.Student.rar"
+      ],
+      "modified": "2026-10-26T11:07:45+00:00"
+    },
+    "https://igg-games.com/finsanity-free-download.html": {
+      "title": "Finsanity",
+      "version": null,
+      "releaseDate": "21 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:16.000Z",
+      "fileSize": "632.44 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2d581a74930427df7c0082304d61783f3cdccff6&dn=Finsanity.rar"
+      ],
+      "modified": "2026-10-26T11:07:52+00:00"
+    },
+    "https://igg-games.com/folk-tography-free-download.html": {
+      "title": "Folk-Tography",
+      "version": null,
+      "releaseDate": "20 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:08.000Z",
+      "fileSize": "264.77 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:8ec1263e360d5a8c9e6f22b2383d0dd871f25707&dn=Folk.Tography.rar"
+      ],
+      "modified": "2026-10-26T11:07:59+00:00"
+    },
+    "https://igg-games.com/sealed-fortress-free-download.html": {
+      "title": "Sealed Fortress",
+      "version": null,
+      "releaseDate": "9 Oct, 2026",
+      "uploadDate": "2026-10-26T10:23:01.000Z",
+      "fileSize": "643.17 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:42a2740fccf753b98df4985f0134ee1cc421beb2&dn=Sealed.Fortress.rar"
+      ],
+      "modified": "2026-10-26T11:08:06+00:00"
+    },
+    "https://igg-games.com/ball-bugz-free-download.html": {
+      "title": "Ball Bugz",
+      "version": null,
+      "releaseDate": "25 Oct, 2026",
+      "uploadDate": "2026-10-26T10:22:52.000Z",
+      "fileSize": "570.49 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:de5c051b4ddbb7b05cbb76202f7752f8b9a77264&dn=Ball.Bugz.rar"
+      ],
+      "modified": "2026-10-26T11:08:13+00:00"
+    },
+    "https://igg-games.com/licensed-to-love-airi-free-download.html": {
+      "title": "Licensed to Love: Airi",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:22:44.000Z",
+      "fileSize": "205.66 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bed63adad099d2902b7d543c3d07a9f9d0b86afe&dn=Licensed.to.Love.Airi.rar"
+      ],
+      "modified": "2026-10-26T11:08:22+00:00"
+    },
+    "https://igg-games.com/laureli-the-blood-dipped-manor-free-download.html": {
+      "title": "LaurEli & the Blood Dipped Manor",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-26T10:22:36.000Z",
+      "fileSize": "508.28 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2cd156c2db0158eb6bc52c61e7d86191a5a3c251&dn=LaurEli."
+      ],
+      "modified": "2026-10-26T11:08:27+00:00"
+    },
+    "https://igg-games.com/a-sweet-date-with-freesia-free-download.html": {
+      "title": "A Sweet Date With : Freesia",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:22:28.000Z",
+      "fileSize": "161.05 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:c0b8063f30d4ccb7ad6dee498ce621161e1d26e0&dn=A.Sweet.Date.With.Freesia.rar"
+      ],
+      "modified": "2026-10-26T11:08:33+00:00"
+    },
+    "https://igg-games.com/a-sweet-date-with-briar-free-download.html": {
+      "title": "A Sweet Date With : Briar",
+      "version": null,
+      "releaseDate": "25 Sep, 2026",
+      "uploadDate": "2026-10-26T10:22:20.000Z",
+      "fileSize": "161.87 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:febd4089a5944a8697d2c80a6c61ae637294464d&dn=A.Sweet.Date.With.Briar.rar"
+      ],
+      "modified": "2026-10-26T11:08:40+00:00"
+    },
+    "https://igg-games.com/a-secret-stay-with-isabella-free-download.html": {
+      "title": "A Secret Stay With : Isabella",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:22:12.000Z",
+      "fileSize": "168.98 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4b0003b136b8902161d321bd76870e1046cc7ba8&dn=A.Secret.Stay.With.Isabella.rar"
+      ],
+      "modified": "2026-10-26T11:08:46+00:00"
+    },
+    "https://igg-games.com/the-wrong-way-free-download.html": {
+      "title": "The Wrong Way",
+      "version": null,
+      "releaseDate": "21 Oct, 2026",
+      "uploadDate": "2026-10-26T10:22:04.000Z",
+      "fileSize": "3.60 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:37b0690f83eb948545c0b1bacfde504f2230df30&dn=The.Wrong.Way.rar"
+      ],
+      "modified": "2026-10-26T11:08:51+00:00"
+    },
+    "https://igg-games.com/monster-girl-evolution-free-download.html": {
+      "title": "Monster Girl Evolution",
+      "version": null,
+      "releaseDate": "8 Sep, 2026",
+      "uploadDate": "2026-10-26T10:21:56.000Z",
+      "fileSize": "209.25 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:fe78a5859c8b97d895f31969dcdbf6012b8bcf10&dn=Monster.Girl.Evolution.rar"
+      ],
+      "modified": "2026-10-26T11:08:58+00:00"
+    },
+    "https://igg-games.com/family-manners-free-download.html": {
+      "title": "Family Manners",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-26T10:21:48.000Z",
+      "fileSize": "460.22 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:263db944b11d1398c3278172e9886faf3e194488&dn=Family.Manners.rar"
+      ],
+      "modified": "2026-10-26T11:09:05+00:00"
+    },
+    "https://igg-games.com/guinea-pig-runaway-together-free-download.html": {
+      "title": "Guinea Pig Runaway Together",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-26T01:23:01.000Z",
+      "fileSize": "453.17 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:9f20b749de422dd99ffa0d4d132f82bc8147bec1&dn=Guinea.Pig.Runaway.Together.rar"
+      ],
+      "modified": "2026-10-29T01:33:55+00:00"
+    },
+    "https://igg-games.com/when-the-embers-wake-free-download.html": {
+      "title": "When the Embers Wake",
+      "version": null,
+      "releaseDate": "27 Oct, 2026",
+      "uploadDate": "2026-10-26T01:22:01.000Z",
+      "fileSize": "640.50 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:898f79e6165c3eaca9700b4f207e484a35c918c8&dn=When.the.Embers.Wake.rar"
+      ],
+      "modified": "2026-10-29T01:31:44+00:00"
+    },
+    "https://igg-games.com/sketch-kingdom-free-download.html": {
+      "title": "Sketch Kingdom",
+      "version": null,
+      "releaseDate": "28 Oct, 2026",
+      "uploadDate": "2026-10-26T01:22:01.000Z",
+      "fileSize": "62.92 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:96752593bed15f3b0c526ebc547e7e35dbdb141c&dn=Sketch.Kingdom.rar"
+      ],
+      "modified": "2026-10-29T01:31:21+00:00"
+    },
+    "https://igg-games.com/grand-theft-idiots-free-download.html": {
+      "title": "Grand Theft Idiots",
+      "version": null,
+      "releaseDate": "19 Oct, 2026",
+      "uploadDate": "2026-10-26T01:21:01.000Z",
+      "fileSize": "291.88 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6579615ab63044384a8c3396dab08e60e7ae60e4&dn=Grand.Theft.Idiots.rar"
+      ],
+      "modified": "2026-10-29T01:30:57+00:00"
+    },
+    "https://igg-games.com/antidote-free-download.html": {
+      "title": "Antidote",
+      "version": null,
+      "releaseDate": "25 Aug, 2026",
+      "uploadDate": "2026-10-26T01:21:01.000Z",
+      "fileSize": "149.56 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:87571ef064c3b4bdda9eae2a59ee5d7917d2e182&dn=Antidote.rar"
+      ],
+      "modified": "2026-10-29T01:30:39+00:00"
+    },
+    "https://igg-games.com/simu-v3-free-download.html": {
+      "title": "Simu V3",
+      "version": "V3",
+      "releaseDate": "30 Jan, 2026",
+      "uploadDate": "2026-10-26T01:21:01.000Z",
+      "fileSize": "7.89 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:50136738de71016672eff6e55cdfd79b31d7d577&dn=Simu.V3.rar"
+      ],
+      "modified": "2026-10-29T01:30:22+00:00"
+    },
+    "https://igg-games.com/slave-princess-elnea-free-download.html": {
+      "title": "Slave Princess Elnea",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-25T20:42:05.000Z",
+      "fileSize": "2.10 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:2134fbf439416fe1f7d93362fbf3c5360dbd1da0&dn=Slave.Princess.Elnea.rar"
+      ],
+      "modified": "2026-10-25T20:45:21+00:00"
+    },
+    "https://igg-games.com/tidy-up-the-halloween-shop-free-download.html": {
+      "title": "Tidy Up the Halloween Shop",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-25T16:44:06.000Z",
+      "fileSize": "1015.34 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:975e3ba3df81d05cec99be2d2319257aa02fefa2&dn=Tidy.Up.the.Halloween.Shop.rar"
+      ],
+      "modified": "2026-10-25T17:07:33+00:00"
+    },
+    "https://igg-games.com/under-canopies-free-download.html": {
+      "title": "Under Canopies",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-25T16:43:58.000Z",
+      "fileSize": "1.25 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:077ad5b70d9592e1f01ecaed23da70f550333968&dn=Under.Canopies.rar"
+      ],
+      "modified": "2026-10-25T17:07:45+00:00"
+    },
+    "https://igg-games.com/bloomtale-free-download.html": {
+      "title": "BloomTale",
+      "version": null,
+      "releaseDate": "23 Oct, 2026",
+      "uploadDate": "2026-10-25T16:43:50.000Z",
+      "fileSize": "332.00 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:10a7e039666adce44fecfd04e68bc75ff60caa8f&dn=BloomTale.rar"
+      ],
+      "modified": "2026-10-25T17:07:58+00:00"
+    },
+    "https://igg-games.com/sayaka-my-naughty-milf-neighbor-free-download.html": {
+      "title": "Sayaka: My Naughty Milf Neighbor",
+      "version": null,
+      "releaseDate": "22 Oct, 2026",
+      "uploadDate": "2026-10-25T16:43:42.000Z",
+      "fileSize": "387.62 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:712df88460313647d19659bf4bda9ba2cd7a0bde&dn=Sayaka.My.Naughty.Milf.Neighbor.rar"
+      ],
+      "modified": "2026-10-25T17:08:12+00:00"
+    },
+    "https://igg-games.com/hockey-legacy-manager-27-free-download.html": {
+      "title": "Hockey Legacy Manager 27",
+      "version": null,
+      "releaseDate": "4 Sep, 2026",
+      "uploadDate": "2026-10-25T16:43:35.000Z",
+      "fileSize": "142.79 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:fc3083cb2e75c1150e9c60a8d979b75d193ddf50&dn=Hockey.Legacy.Manager.27.rar"
+      ],
+      "modified": "2026-10-25T17:08:26+00:00"
     }
   },
   "retry": {
-    "https://igg-games.com/touqi-free-download.html": {
-      "modified": "2026-12-17T23:30:00+00:00",
-      "tries": 3
-    },
-    "https://igg-games.com/things-too-ugly-free-download.html": {
-      "modified": "2026-12-17T23:29:52+00:00",
-      "tries": 3
-    },
-    "https://igg-games.com/le-mans-ultimate-free-download.html": {
-      "modified": "2026-12-08T20:50:27+00:00",
-      "tries": 2
-    },
-    "https://igg-games.com/farmers-diary-free-download.html": {
-      "modified": "2026-12-20T09:16:19+00:00",
-      "tries": 1
-    },
-    "https://igg-games.com/arctic-drive-free-download.html": {
-      "modified": "2026-12-22T03:47:41+00:00",
-      "tries": 1
-    },
     "https://igg-games.com/life-shadow-celestial-call-free-download.html": {
       "modified": "2026-11-28T21:43:35+00:00",
       "tries": 1
@@ -19154,10 +20355,6 @@
       "modified": "2026-12-03T22:27:31+00:00",
       "tries": 1
     },
-    "https://igg-games.com/big-hops-together-free-download.html": {
-      "modified": "2026-12-24T06:42:59+00:00",
-      "tries": 2
-    },
     "https://igg-games.com/labyban-free-download.html": {
       "modified": "2026-12-05T14:14:22+00:00",
       "tries": 2
@@ -19238,12 +20435,56 @@
       "modified": "2026-12-17T23:24:06+00:00",
       "tries": 1
     },
+    "https://igg-games.com/big-hops-together-free-download.html": {
+      "modified": "2026-12-24T06:42:59+00:00",
+      "tries": 3
+    },
+    "https://igg-games.com/le-mans-ultimate-free-download.html": {
+      "modified": "2026-12-08T20:50:27+00:00",
+      "tries": 3
+    },
+    "https://igg-games.com/farmers-diary-free-download.html": {
+      "modified": "2026-12-20T09:16:19+00:00",
+      "tries": 2
+    },
+    "https://igg-games.com/arctic-drive-free-download.html": {
+      "modified": "2026-12-22T03:47:41+00:00",
+      "tries": 2
+    },
     "https://igg-games.com/nomad-drive-free-download.html": {
       "modified": "2026-12-14T01:38:11+00:00",
-      "tries": 1
+      "tries": 2
     },
     "https://igg-games.com/geoplanetical-free-download.html": {
       "modified": "2026-12-22T03:45:30+00:00",
+      "tries": 2
+    },
+    "https://igg-games.com/pc-cafe-simulator-free-download.html": {
+      "modified": "2026-12-14T01:43:15+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/europa-universalis-v-free-download.html": {
+      "modified": "2026-11-25T06:34:59+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/ghost-master-resurrection-free-download.html": {
+      "modified": "2026-12-17T17:47:49+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/probably-stolen-cyberpunk-shopkeeper-sim-free-download.html": {
+      "modified": "2026-12-14T01:39:22+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/project-hunt-free-download.html": {
+      "modified": "2026-12-24T07:31:15+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/crack-free-download.html": {
+      "modified": "2026-12-01T15:08:37+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/giggleland-free-download.html": {
+      "modified": "2026-11-12T23:53:15+00:00",
       "tries": 1
     }
   }
