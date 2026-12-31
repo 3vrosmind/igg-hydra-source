@@ -1,5 +1,5 @@
 {
-  "nextPage": 460,
+  "nextPage": 472,
   "posts": {
     "https://igg-games.com/waterpark-simulator-free-download.html": {
       "title": "Waterpark Simulator (v1.1.23)",
@@ -32694,15 +32694,15 @@
       "modified": "2026-09-09T18:02:52+00:00"
     },
     "https://igg-games.com/automobilista-2-free-download.html": {
-      "title": "Automobilista 2 (v1.6.9.96 & All DLCs)",
-      "version": "v1.6.9.96",
+      "title": "Automobilista 2 (v1.7.1.0 & All DLCs)",
+      "version": "v1.7.1.0",
       "releaseDate": "31 Mar, 2020",
-      "uploadDate": "2026-09-08T13:43:56.000Z",
-      "fileSize": "109.90 GB",
+      "uploadDate": "2026-12-30T14:46:56.000Z",
+      "fileSize": "113.16 GB",
       "uris": [
-        "magnet:?xt=urn:btih:d0718adb21708e66deca810dfbbc7f24136960d5&dn=Automobilista.2.Hungaroring-RUNE"
+        "magnet:?xt=urn:btih:5b7ee72f6d858b3112b837e5679ebce769e603e0&dn=Automobilista.2.Circuit.du.Mans.1971-RUNE"
       ],
-      "modified": "2026-11-15T07:54:46+00:00"
+      "modified": "2026-12-30T20:46:02+00:00"
     },
     "https://igg-games.com/cyberfuck-2067-free-download.html": {
       "title": "Cyberfuck 2067",
@@ -40414,29 +40414,1098 @@
         "magnet:?xt=urn:btih:2f5338c7f60afd6728c34b75e1eb12e65e9f8beb&dn=Kiana."
       ],
       "modified": "2026-08-12T12:50:26+00:00"
+    },
+    "https://igg-games.com/snowed-in-free-download-2.html": {
+      "title": "Snowed In",
+      "version": null,
+      "releaseDate": "15 Dec, 2026",
+      "uploadDate": "2026-12-30T22:54:13.000Z",
+      "fileSize": "8.39 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:db7013e721b6d6dbf3f41c0012f6af896d2350eb&dn=Snowed.In-TENOKE"
+      ],
+      "modified": "2026-12-30T22:54:13+00:00"
+    },
+    "https://igg-games.com/train-station-staff-simulator-free-download.html": {
+      "title": "Train Station Staff Simulator",
+      "version": null,
+      "releaseDate": "26 Nov, 2026",
+      "uploadDate": "2026-12-30T22:40:17.000Z",
+      "fileSize": "2.06 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:f8ef2dfc017d377b28082e6869e34bc74ce34c3b&dn=Train.Station.Staff.Simulator-TENOKE"
+      ],
+      "modified": "2026-12-30T22:40:17+00:00"
+    },
+    "https://igg-games.com/mountain-mover-free-download.html": {
+      "title": "Mountain Mover",
+      "version": null,
+      "releaseDate": "24 Dec, 2026",
+      "uploadDate": "2026-12-30T22:11:18.000Z",
+      "fileSize": "90.63 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b8764dd84bfc15eeccc164acf16d1fefc93d1ced&dn=Mountain.Mover.rar"
+      ],
+      "modified": "2026-12-30T22:21:32+00:00"
+    },
+    "https://igg-games.com/to-kill-eros-free-download.html": {
+      "title": "To Kill Eros",
+      "version": null,
+      "releaseDate": "29 May, 2026",
+      "uploadDate": "2026-12-30T22:11:10.000Z",
+      "fileSize": "1.51 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:38f02f3d105b5741b67306f121f6da2b0d997ff0&dn=To.Kill.Eros.rar"
+      ],
+      "modified": "2026-12-30T22:21:47+00:00"
+    },
+    "https://igg-games.com/your-presence-is-delaying-progress-free-download.html": {
+      "title": "Your Presence Is Delaying Progress",
+      "version": null,
+      "releaseDate": "29 Dec, 2026",
+      "uploadDate": "2026-12-30T20:48:08.000Z",
+      "fileSize": "532.28 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bcb778045c203bc1b1e447fe2e8c22740fbeab53&dn=Your.Presence.Is.Delaying.Progress.rar"
+      ],
+      "modified": "2026-12-30T20:48:33+00:00"
+    },
+    "https://igg-games.com/wrong-number-free-download.html": {
+      "title": "Wrong Number",
+      "version": null,
+      "releaseDate": "5 Nov, 2024",
+      "uploadDate": "2026-08-12T12:40:39.000Z",
+      "fileSize": "670.45 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:15398ebeec3b742eed90b5fdc60e40df5436fcdf&dn=Wrong.Number.rar"
+      ],
+      "modified": "2026-08-12T12:50:20+00:00"
+    },
+    "https://igg-games.com/maneater-free-download.html": {
+      "title": "Maneater",
+      "version": null,
+      "releaseDate": "25 May, 2021",
+      "uploadDate": "2026-08-12T02:00:47.000Z",
+      "fileSize": "17.07 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ed75fc4f69b4db760a05b7957a22f82f4af9c710&dn=Maneater-RUNE"
+      ],
+      "modified": "2026-08-13T11:02:40+00:00"
+    },
+    "https://igg-games.com/weed-supermarket-simulator-free-download.html": {
+      "title": "Weed Supermarket Simulator",
+      "version": null,
+      "releaseDate": "12 Aug, 2026",
+      "uploadDate": "2026-08-12T01:51:51.000Z",
+      "fileSize": "1.84 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:05ea50ac8716e7ddf3872f9bfdaf1e249c826e46&dn=Weed.Supermarket.Simulator-TENOKE"
+      ],
+      "modified": "2026-08-13T11:02:42+00:00"
+    },
+    "https://igg-games.com/system-breakdown-free-download.html": {
+      "title": "System Breakdown",
+      "version": null,
+      "releaseDate": "12 Aug, 2026",
+      "uploadDate": "2026-08-12T01:46:37.000Z",
+      "fileSize": "1.21 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ab5c0a2e697fd6faf8955424b4af0bffdcbcef41&dn=System.Breakdown-TENOKE"
+      ],
+      "modified": "2026-08-13T11:02:45+00:00"
+    },
+    "https://igg-games.com/maries-adventure-free-download.html": {
+      "title": "Marie’s Adventure",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-11T19:59:26.000Z",
+      "fileSize": "1.72 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:6e095b446e7d258643fad8b3217860aad96a6bd5&dn=Maries.Adventure.rar"
+      ],
+      "modified": "2026-08-11T20:22:20+00:00"
+    },
+    "https://igg-games.com/ajnabee-the-unknown-free-download.html": {
+      "title": "Ajnabee – The Unknown",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T19:59:19.000Z",
+      "fileSize": "4.33 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:c8f55117d2f054a914f4f0041ce4432c0a8c8e5f&dn=Ajnabee.The.Unknown.rar"
+      ],
+      "modified": "2026-08-11T20:22:35+00:00"
+    },
+    "https://igg-games.com/deep-space-outpost-free-download.html": {
+      "title": "Deep Space Outpost",
+      "version": null,
+      "releaseDate": "14 Jul, 2026",
+      "uploadDate": "2026-08-11T19:55:01.000Z",
+      "fileSize": "54.12 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:f8f74705ec031796a32f05885fa7e1018de5d800&dn=Deep.Space.Outpost.rar"
+      ],
+      "modified": "2026-08-13T20:02:26+00:00"
+    },
+    "https://igg-games.com/dreamecho-free-download.html": {
+      "title": "DreamEcho",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:13:13.000Z",
+      "fileSize": "1.52 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:9d32434c540d0e8143e3b8e624db95f21891bdf0&dn=DreamEcho.rar"
+      ],
+      "modified": "2026-08-11T17:40:13+00:00"
+    },
+    "https://igg-games.com/the-lord-of-the-rings-war-in-the-north-legacy-edition-free-download.html": {
+      "title": "The Lord of the Rings: War in the North – Legacy Edition (v558552)",
+      "version": "v558552",
+      "releaseDate": "11 Aug, 2026",
+      "uploadDate": "2026-08-11T17:13:07.000Z",
+      "fileSize": "12.91 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:d3dbd3e0ff49f082adf88d9cd30a176310f129a5&dn=The.Lord.of.the.Rings.War.in.the.North.Legacy.Edition-RUNE"
+      ],
+      "modified": "2026-11-13T21:11:34+00:00"
+    },
+    "https://igg-games.com/unhuman-free-download.html": {
+      "title": "UNHUMAN",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:11:56.000Z",
+      "fileSize": "283.62 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7b43c0307330db3c3ff6d436d7a7fef41afe3c21&dn=UNHUMAN.rar"
+      ],
+      "modified": "2026-08-11T17:40:28+00:00"
+    },
+    "https://igg-games.com/ballatory-free-download.html": {
+      "title": "Ballatory",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:11:48.000Z",
+      "fileSize": "143.32 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e1142342cc8f3f6fb9872d04a2f0c665db39c8e3&dn=Ballatory.rar"
+      ],
+      "modified": "2026-08-11T17:40:37+00:00"
+    },
+    "https://igg-games.com/three-kingdoms-alias-free-download.html": {
+      "title": "Three Kingdoms : Alias",
+      "version": null,
+      "releaseDate": "13 Jul, 2026",
+      "uploadDate": "2026-08-11T17:11:40.000Z",
+      "fileSize": "847.02 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:9be28d1f04d1b032637a0d3a393bf5efd92a8461&dn=Three%20Kingdoms%20Alias.rar"
+      ],
+      "modified": "2026-08-11T17:40:44+00:00"
+    },
+    "https://igg-games.com/cult-of-pin-free-download.html": {
+      "title": "Cult of PiN",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:11:32.000Z",
+      "fileSize": "130.51 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e469356c1e7c76c79e70886791f410784ff8638b&dn=Cult.of.PiN.rar"
+      ],
+      "modified": "2026-08-11T17:40:52+00:00"
+    },
+    "https://igg-games.com/the-severed-gods-free-download.html": {
+      "title": "The Severed Gods",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:11:24.000Z",
+      "fileSize": "2.27 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:4529beb9c25a296dbd38deb8ffc4284c5a8ae478&dn=The%20Severed%20Gods.rar"
+      ],
+      "modified": "2026-08-11T17:40:59+00:00"
+    },
+    "https://igg-games.com/super-shout-showdown-free-download.html": {
+      "title": "Super Shout Showdown",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-11T17:11:16.000Z",
+      "fileSize": "5.39 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:92c2a5c8a277bd0c88380874b36936f1e9c52478&dn=Super%20Shout%20Showdown.rar"
+      ],
+      "modified": "2026-08-11T17:41:06+00:00"
+    },
+    "https://igg-games.com/frozen-ship-free-download.html": {
+      "title": "Frozen Ship",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-11T17:11:07.000Z",
+      "fileSize": "1.24 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ae706f2c4e28c8ff60bcc0676dcb1c9117e51cc3&dn=Frozen%20Ship.rar"
+      ],
+      "modified": "2026-08-11T17:41:14+00:00"
+    },
+    "https://igg-games.com/car-wash-simulator-free-download.html": {
+      "title": "Car Wash Simulator",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:10:58.000Z",
+      "fileSize": "2.76 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:5648deebbaae7f197611ba997abaf2ddf7365417&dn=Car%20Wash%20Simulator.rar"
+      ],
+      "modified": "2026-08-11T17:41:24+00:00"
+    },
+    "https://igg-games.com/fish-to-cats-catch-feed-free-download.html": {
+      "title": "Fish to Cats: Catch & Feed",
+      "version": null,
+      "releaseDate": "22 Jul, 2026",
+      "uploadDate": "2026-08-11T17:10:51.000Z",
+      "fileSize": "159.58 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:743e95fec17aff920222812a541efc311333cf7c&dn=Fish%20to%20Cats%20Catch%20"
+      ],
+      "modified": "2026-08-11T17:41:30+00:00"
+    },
+    "https://igg-games.com/gemblades-free-download.html": {
+      "title": "Gemblades",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-11T17:10:42.000Z",
+      "fileSize": "478.48 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:462d0b9b15d6b430c61e1b77fc6e4413bbd15bc7&dn=Gemblades.rar"
+      ],
+      "modified": "2026-08-11T17:41:37+00:00"
+    },
+    "https://igg-games.com/lucky-shot-free-download-2.html": {
+      "title": "Lucky Shot",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-11T17:10:34.000Z",
+      "fileSize": "314.90 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2f55eff456afbe2cd1f802387f988aa9e03e8b6e&dn=Lucky%20Shot.rar"
+      ],
+      "modified": "2026-08-11T17:41:44+00:00"
+    },
+    "https://igg-games.com/hachishakusama-%e5%85%ab%e5%b0%ba%e6%a7%98%e3%81%8c%e3%81%84%e3%81%9f%e5%a4%8f%e4%bc%91%e3%81%bf-free-download.html": {
+      "title": "Hachishakusama | 八尺様がいた夏休み",
+      "version": null,
+      "releaseDate": "29 Jul, 2026",
+      "uploadDate": "2026-08-11T17:10:26.000Z",
+      "fileSize": "3.04 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3275c4e21f23508d8c12d979ea3f81db682ae597&dn=Hachishakusama.rar"
+      ],
+      "modified": "2026-08-11T17:41:51+00:00"
+    },
+    "https://igg-games.com/last-breath-free-download.html": {
+      "title": "Last Breath",
+      "version": null,
+      "releaseDate": "7 Jul, 2026",
+      "uploadDate": "2026-08-11T17:10:18.000Z",
+      "fileSize": "1.58 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:e091726a1360536a3e72a4d2befe00baec1cee1c&dn=Last%20Breath.rar"
+      ],
+      "modified": "2026-08-11T17:42:00+00:00"
+    },
+    "https://igg-games.com/hell-deck-free-download.html": {
+      "title": "Hell Deck",
+      "version": null,
+      "releaseDate": "3 Aug, 2026",
+      "uploadDate": "2026-08-11T17:10:09.000Z",
+      "fileSize": "263.45 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:33975d8f5a92b8434a7f638b6226c0afcddabcbc&dn=Hell.Deck.rar"
+      ],
+      "modified": "2026-08-11T17:42:07+00:00"
+    },
+    "https://igg-games.com/organize-my-shop-free-download.html": {
+      "title": "Organize my Shop",
+      "version": null,
+      "releaseDate": "24 Jul, 2026",
+      "uploadDate": "2026-08-11T17:09:59.000Z",
+      "fileSize": "696.67 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:a4e9e19adb4b7871efee7ca19d52b82e7495d470&dn=Organize%20my%20Shop.rar"
+      ],
+      "modified": "2026-08-11T17:42:13+00:00"
+    },
+    "https://igg-games.com/runt-free-download.html": {
+      "title": "RUNT",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:09:50.000Z",
+      "fileSize": "599.48 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:125ed617125dffdc7c60c9b0c77fbe14f644a125&dn=RUNT.rar"
+      ],
+      "modified": "2026-08-11T17:42:20+00:00"
+    },
+    "https://igg-games.com/outclaw-free-download.html": {
+      "title": "OUTCLAW",
+      "version": null,
+      "releaseDate": "29 Jul, 2026",
+      "uploadDate": "2026-08-11T17:09:42.000Z",
+      "fileSize": "3.56 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b4c3cecc61bfc24e2a43c44a46a5b85e653f74ed&dn=OUTCLAW.rar"
+      ],
+      "modified": "2026-08-11T17:42:27+00:00"
+    },
+    "https://igg-games.com/clan-and-crown-free-download.html": {
+      "title": "Clan and Crown",
+      "version": null,
+      "releaseDate": "9 Aug, 2026",
+      "uploadDate": "2026-08-11T17:09:34.000Z",
+      "fileSize": "146.92 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:6e905f5454a3d1e1f3e0350389fe2cc5a273b88e&dn=Clan%20and%20Crown.rar"
+      ],
+      "modified": "2026-08-11T17:42:34+00:00"
+    },
+    "https://igg-games.com/blackdoor-free-download.html": {
+      "title": "Blackdoor",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-11T17:09:26.000Z",
+      "fileSize": "28.15 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:192c193907e8d6009a522021c28c88985f28717b&dn=Blackdoor.rar"
+      ],
+      "modified": "2026-08-11T17:42:41+00:00"
+    },
+    "https://igg-games.com/fairtravel-battle-ccg-free-download.html": {
+      "title": "Fairtravel Battle CCG",
+      "version": null,
+      "releaseDate": "31 Jul, 2026",
+      "uploadDate": "2026-08-11T17:09:18.000Z",
+      "fileSize": "268.59 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bbc87becabe3aaa5c3208c9f75702af855149b6c&dn=Fairtravel%20Battle%20CCG.rar"
+      ],
+      "modified": "2026-08-11T17:43:07+00:00"
+    },
+    "https://igg-games.com/tale-of-the-bullet-knight-free-download.html": {
+      "title": "Tale of the Bullet Knight",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:09:10.000Z",
+      "fileSize": "619.73 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:4f3b492d1c30223ea010770dcc9d9be075f9ffc8&dn=Tale%20of%20the%20Bullet%20Knight.rar"
+      ],
+      "modified": "2026-08-11T17:42:59+00:00"
+    },
+    "https://igg-games.com/tessera-free-download.html": {
+      "title": "Tessera",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:09:01.000Z",
+      "fileSize": "385.67 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:d59b7accf1db0fd71fbb7ea25d173880f8d1fdc8&dn=Tessera.rar"
+      ],
+      "modified": "2026-08-11T17:42:51+00:00"
+    },
+    "https://igg-games.com/megako%e2%98%86punch-free-download.html": {
+      "title": "MEGAKO☆PUNCH!",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:08:54.000Z",
+      "fileSize": "88.10 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bea24af34ddb26237c232f3f8f8bda9779327db9&dn=MEGAKO_PUNCH.rar"
+      ],
+      "modified": "2026-08-11T17:43:18+00:00"
+    },
+    "https://igg-games.com/closed-circuit-recursive-idle-free-download.html": {
+      "title": "Closed Circuit: Recursive Idle",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:08:37.000Z",
+      "fileSize": "46.00 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:42b51a83eb4ae7d80d0a7ad61993a7718f58a243&dn=Closed%20Circuit%20Recursive%20Idle.rar"
+      ],
+      "modified": "2026-08-11T17:43:35+00:00"
+    },
+    "https://igg-games.com/bookstore-simulator-free-download.html": {
+      "title": "BookStore Simulator",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:08:29.000Z",
+      "fileSize": "5.56 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:31fa841ac4eec4fe7769cb30ab0d134dc1990639&dn=BookStore.Simulator.rar"
+      ],
+      "modified": "2026-08-11T17:43:50+00:00"
+    },
+    "https://igg-games.com/echobreaker-free-download.html": {
+      "title": "Echobreaker",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-11T17:08:21.000Z",
+      "fileSize": "210.31 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:d04c8b7d1e972d3d528208b7af0898612cb6118e&dn=Echobreaker.rar"
+      ],
+      "modified": "2026-08-11T17:43:56+00:00"
+    },
+    "https://igg-games.com/wicked-little-witch-%e5%b0%8f%e5%b0%8f%e5%9d%8f%e5%a5%b3%e5%b7%ab-free-download.html": {
+      "title": "Wicked Little Witch 小小坏女巫",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:08:12.000Z",
+      "fileSize": "158.87 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:55eff528361149b3fb8f6c3aea65bd5b3db98384&dn=Wicked%20Little%20Witch.rar"
+      ],
+      "modified": "2026-08-11T17:44:04+00:00"
+    },
+    "https://igg-games.com/watch-the-edge-honey-free-download.html": {
+      "title": "Watch The Edge Honey!",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-11T17:08:04.000Z",
+      "fileSize": "2.78 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:bee2030cf15db8e8d37f920f3c3aa9f09fa4ae3d&dn=Watch%20The%20Edge%20Honey.rar"
+      ],
+      "modified": "2026-08-11T17:44:10+00:00"
+    },
+    "https://igg-games.com/pixel-orbit-free-download.html": {
+      "title": "Pixel Orbit",
+      "version": null,
+      "releaseDate": "20 Jul, 2026",
+      "uploadDate": "2026-08-11T17:07:56.000Z",
+      "fileSize": "49.66 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e1d10d43dbaf20c85ad06f204a0f954c282ed72c&dn=Pixel.Orbit.rar"
+      ],
+      "modified": "2026-08-11T17:44:18+00:00"
+    },
+    "https://igg-games.com/covenant-tower-free-download.html": {
+      "title": "Covenant Tower",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T17:07:48.000Z",
+      "fileSize": "44.77 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:18d8862634923b073d1b09b49cc4d0d95a67aad3&dn=Covenant%20Tower.rar"
+      ],
+      "modified": "2026-08-11T17:44:25+00:00"
+    },
+    "https://igg-games.com/pight-free-download.html": {
+      "title": "Pight",
+      "version": null,
+      "releaseDate": "8 Aug, 2026",
+      "uploadDate": "2026-08-11T17:07:40.000Z",
+      "fileSize": "35.05 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:98972bae9aff8fa5092bf34f77a5be11679f7501&dn=Pight.rar"
+      ],
+      "modified": "2026-08-11T17:44:32+00:00"
+    },
+    "https://igg-games.com/pack-my-order-free-download.html": {
+      "title": "Pack my Order",
+      "version": null,
+      "releaseDate": "5 Aug, 2026",
+      "uploadDate": "2026-08-11T17:07:32.000Z",
+      "fileSize": "342.96 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:8ad7df57ac4426e33443d21c286b5b60e67e2e68&dn=Pack%20my%20Order.rar"
+      ],
+      "modified": "2026-08-11T17:44:39+00:00"
+    },
+    "https://igg-games.com/biz-helmsman-free-download.html": {
+      "title": "BIZ Helmsman",
+      "version": null,
+      "releaseDate": "8 Aug, 2026",
+      "uploadDate": "2026-08-11T17:07:23.000Z",
+      "fileSize": "3.08 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:618ec0d9626d2040030aa990319c0182176f6ce9&dn=BIZ.Helmsman.rar"
+      ],
+      "modified": "2026-08-11T17:44:46+00:00"
+    },
+    "https://igg-games.com/lovecraft-locker-2-tentacle-breach-free-download.html": {
+      "title": "Lovecraft Locker 2: Tentacle Breach",
+      "version": null,
+      "releaseDate": "4 Aug, 2026",
+      "uploadDate": "2026-08-11T17:07:15.000Z",
+      "fileSize": "500.19 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5006cf320feacaab258d551bde535b8d96e5af1c&dn=Lovecraft%20Locker%202%20Tentacle%20Breach.rar"
+      ],
+      "modified": "2026-08-11T17:44:53+00:00"
+    },
+    "https://igg-games.com/snekromancy-free-download.html": {
+      "title": "SnekromancY",
+      "version": null,
+      "releaseDate": "29 Jul, 2026",
+      "uploadDate": "2026-08-11T17:07:07.000Z",
+      "fileSize": "88.46 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bdb9e89a5bd934a2302d35723f3ae60d4742f818&dn=SnekromancY.rar"
+      ],
+      "modified": "2026-08-11T17:45:00+00:00"
+    },
+    "https://igg-games.com/hole-is-mine-free-download.html": {
+      "title": "Hole Is Mine",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T05:00:12.000Z",
+      "fileSize": "160.90 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:639c4668bfc65e877fd2df5a464be6bf00942fb2&dn=Hole.Is.Mine.rar"
+      ],
+      "modified": "2026-08-11T05:03:05+00:00"
+    },
+    "https://igg-games.com/figure-shop-simulator-free-download.html": {
+      "title": "Figure Shop Simulator",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-11T03:10:08.000Z",
+      "fileSize": "908.76 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bf0fbbbef94a704224c3df17a01766cd69aedeec&dn=Figure.Shop.Simulator-TENOKE"
+      ],
+      "modified": "2026-08-11T03:10:08+00:00"
+    },
+    "https://igg-games.com/cyberpunk-sfx-free-download.html": {
+      "title": "Cyberpunk SFX",
+      "version": null,
+      "releaseDate": "8 Aug, 2026",
+      "uploadDate": "2026-08-11T03:09:36.000Z",
+      "fileSize": "748.92 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b7570ce98226a9cea0970e8dadf8e9b654d487d3&dn=Cyberpunk.SFX-TENOKE"
+      ],
+      "modified": "2026-08-11T03:09:36+00:00"
+    },
+    "https://igg-games.com/dark-succubus-free-download.html": {
+      "title": "Dark Succubus",
+      "version": null,
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-10T17:35:11.000Z",
+      "fileSize": "1.63 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:67598163439f814512c1ebd30745d705e5ead124&dn=Dark.Succubus.rar"
+      ],
+      "modified": "2026-08-10T17:42:00+00:00"
+    },
+    "https://igg-games.com/my-merry-may-with-be-free-download.html": {
+      "title": "My Merry May with be",
+      "version": null,
+      "releaseDate": "2 Aug, 2026",
+      "uploadDate": "2026-08-10T17:35:03.000Z",
+      "fileSize": "2.92 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ed380e6526e51ac54f3287dae2ebab2ed9bc919b&dn=My.Merry.May.with.be.rar"
+      ],
+      "modified": "2026-08-10T17:42:15+00:00"
+    },
+    "https://igg-games.com/pax-autocratica-free-download.html": {
+      "title": "Pax Autocratica (v2026.09.05)",
+      "version": "v2026.09.05",
+      "releaseDate": "10 Aug, 2026",
+      "uploadDate": "2026-08-10T16:21:37.000Z",
+      "fileSize": "26.18 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:6ab15eacd4dcd866994d9db248641eddb2befad4&dn=Pax.Autocratica.v2026.09.05.rar"
+      ],
+      "modified": "2026-09-05T11:27:32+00:00"
+    },
+    "https://igg-games.com/sexophobia-%f0%9f%94%9e-free-download.html": {
+      "title": "SEXOPHOBIA 🔞",
+      "version": null,
+      "releaseDate": "8 Aug, 2026",
+      "uploadDate": "2026-08-09T22:45:39.000Z",
+      "fileSize": "1.16 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:b1dcf8d31ccd47eb2b3a1b584747477bae4e128a&dn=SEXOPHOBIA.rar"
+      ],
+      "modified": "2026-08-09T22:52:11+00:00"
+    },
+    "https://igg-games.com/welcome-to-the-sharehouse-domestic-life-with-three-cute-girls-free-download.html": {
+      "title": "Welcome to the Sharehouse! ~ domestic life with three cute girls~",
+      "version": null,
+      "releaseDate": "30 Jul, 2026",
+      "uploadDate": "2026-08-09T22:45:29.000Z",
+      "fileSize": "1.29 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:1550fbab5aaf32a57399319ef84ec1df5cf6d591&dn=Welcome.to.the.Sharehouse.domestic.life.with.three.cute.girls.rar"
+      ],
+      "modified": "2026-08-09T22:52:24+00:00"
+    },
+    "https://igg-games.com/sexual-sealing-dungeon-eronest-free-download.html": {
+      "title": "Sexual Sealing Dungeon: Eronest",
+      "version": null,
+      "releaseDate": "13 Dec, 2024",
+      "uploadDate": "2026-08-09T19:59:01.000Z",
+      "fileSize": "216.07 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b654812851832263924d91131dab51c05e9bfb47&dn=Sexual.Sealing.Dungeon.Eronest.rar"
+      ],
+      "modified": "2026-08-11T20:23:14+00:00"
+    },
+    "https://igg-games.com/1812-the-invasion-of-canada-free-download.html": {
+      "title": "1812: The Invasion of Canada",
+      "version": null,
+      "releaseDate": "4 Aug, 2017",
+      "uploadDate": "2026-08-09T19:59:01.000Z",
+      "fileSize": "198.60 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e0dc3e01b9eed4afd643e94b776eeb5269c9f4dd&dn=1812.The.Invasion.of.Canada.rar"
+      ],
+      "modified": "2026-08-11T20:23:30+00:00"
+    },
+    "https://igg-games.com/dragonhold-free-download-2.html": {
+      "title": "Dragonhold (v1.0)",
+      "version": "v1.0",
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-09T07:26:08.000Z",
+      "fileSize": "30.09 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ed246d9254bfe90673e13041e7280509d5bc57a8&dn=Dragonhold.rar"
+      ],
+      "modified": "2026-08-09T07:27:09+00:00"
+    },
+    "https://igg-games.com/alice-and-the-devils-prison-free-download.html": {
+      "title": "Alice and the Devil’s Prison",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-09T03:22:30.000Z",
+      "fileSize": "113.90 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:649e128aec9fae0082df828cd76c8787389ef79b&dn=Alice.and.the.Devils.Prison.rar"
+      ],
+      "modified": "2026-08-09T03:23:44+00:00"
+    },
+    "https://igg-games.com/wanderer-broken-bed-free-download.html": {
+      "title": "WANDERER: Broken Bed",
+      "version": null,
+      "releaseDate": "31 Jul, 2026",
+      "uploadDate": "2026-08-09T03:22:23.000Z",
+      "fileSize": "2.21 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:6a6093fac00b258cb9bc77efa99f49ad59982a6c&dn=WANDERER.Broken.Bed.rar"
+      ],
+      "modified": "2026-08-09T03:23:37+00:00"
+    },
+    "https://igg-games.com/esoterika-free-download.html": {
+      "title": "Esoterika",
+      "version": null,
+      "releaseDate": "4 Aug, 2026",
+      "uploadDate": "2026-08-09T03:22:15.000Z",
+      "fileSize": "893.17 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2dbb820608f73bd848fe8cfb962f7b08f211ba54&dn=Esoterika.rar"
+      ],
+      "modified": "2026-08-09T03:23:30+00:00"
+    },
+    "https://igg-games.com/elizas-secret-potion-free-download.html": {
+      "title": "Eliza’s Secret Potion",
+      "version": null,
+      "releaseDate": "31 Jul, 2026",
+      "uploadDate": "2026-08-09T03:22:07.000Z",
+      "fileSize": "593.24 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:60221b5273cf9ab272f4e325807a11bad78b6ffc&dn=Elizas.Secret.Potion.rar"
+      ],
+      "modified": "2026-08-09T03:23:24+00:00"
+    },
+    "https://igg-games.com/cyberpunk-brothel-%f0%9f%a4%96-free-download.html": {
+      "title": "Cyberpunk Brothel 🤖",
+      "version": null,
+      "releaseDate": "30 Jul, 2026",
+      "uploadDate": "2026-08-09T03:21:59.000Z",
+      "fileSize": "1000.90 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:1f607d3f039d5b101cdd05b7c2015d57c8457968&dn=Cyberpunk.Brothel.rar"
+      ],
+      "modified": "2026-08-09T03:23:16+00:00"
+    },
+    "https://igg-games.com/lilim-clicker-free-download.html": {
+      "title": "Lilim Clicker",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T19:21:16.000Z",
+      "fileSize": "273.76 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:c3c4e08de3b29ec6b734e7639555dc9175b14f56&dn=Lilim.Clicker.rar"
+      ],
+      "modified": "2026-08-08T19:24:48+00:00"
+    },
+    "https://igg-games.com/forest-doesnt-care-free-download.html": {
+      "title": "Forest Doesn’t Care",
+      "version": null,
+      "releaseDate": "29 Aug, 2025",
+      "uploadDate": "2026-08-08T17:34:01.000Z",
+      "fileSize": "21.66 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3e5ed2cadcf3d10738ea3fc4f88ad52e0d6680af&dn=Forest.Doesnt.Care.rar"
+      ],
+      "modified": "2026-08-10T17:40:49+00:00"
+    },
+    "https://igg-games.com/im-no-demonlord-free-download.html": {
+      "title": "I’m No Demonlord",
+      "version": null,
+      "releaseDate": "5 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:57.000Z",
+      "fileSize": "231.79 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:7b63b59eaae5065c2b9e51c6656b33bb804682f0&dn=Im.No.Demonlord.rar"
+      ],
+      "modified": "2026-08-08T08:40:11+00:00"
+    },
+    "https://igg-games.com/%e6%97%a5%e6%9c%ac%e4%ba%8b%e6%95%85%e7%89%a9%e4%bb%b6%e7%9b%a3%e8%a6%96%e5%8d%94%e4%bc%9a3-japan-stigmatized-property-free-download.html": {
+      "title": "日本事故物件監視協会3 -Japan Stigmatized Property- (v1.0.9)",
+      "version": "v1.0.9",
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:49.000Z",
+      "fileSize": "634.40 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:f74a2c9b99a4851f3e519bdd7327430436564850&dn=Japan.Stigmatized.Property.v1.0.9.rar"
+      ],
+      "modified": "2026-11-08T22:10:37+00:00"
+    },
+    "https://igg-games.com/expeditions-samurai-free-download.html": {
+      "title": "Expeditions: Samurai",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:42.000Z",
+      "fileSize": "6.88 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:8501ef2d642b0f8a22a6e72db15dd927846fced3&dn=Expeditions.Samurai.rar"
+      ],
+      "modified": "2026-08-08T08:40:38+00:00"
+    },
+    "https://igg-games.com/we-junk-artists-free-download.html": {
+      "title": "We, Junk Artists",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:34.000Z",
+      "fileSize": "310.84 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:b6fa4048193aa363ea3e7cb70fa0e9a58551160c&dn=We.Junk.Artists.rar"
+      ],
+      "modified": "2026-08-08T08:40:45+00:00"
+    },
+    "https://igg-games.com/rancher-a-new-life-free-download.html": {
+      "title": "Rancher: A new life",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:27.000Z",
+      "fileSize": "7.25 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:ca5d7efaff5ccb051105654d9c6af75ace22a98c&dn=Rancher.A.new.life.rar"
+      ],
+      "modified": "2026-08-08T08:41:06+00:00"
+    },
+    "https://igg-games.com/innocent-assault-ss-free-download.html": {
+      "title": "Innocent Assault SS",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:19.000Z",
+      "fileSize": "2.68 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:308504887208c7eb0da1f43a101027c7fcf9df54&dn=Innocent.Assault.SS.rar"
+      ],
+      "modified": "2026-08-08T08:41:18+00:00"
+    },
+    "https://igg-games.com/origin-story-season-1-free-download.html": {
+      "title": "Origin Story – Season 1",
+      "version": null,
+      "releaseDate": "3 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:10.000Z",
+      "fileSize": "5.62 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:bd2cc48d1cf064484e17a346eb3224129aed4407&dn=Origin.Story.Season.1.rar"
+      ],
+      "modified": "2026-08-08T08:41:27+00:00"
+    },
+    "https://igg-games.com/obsessed-lucy-free-download.html": {
+      "title": "Obsessed Lucy",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:22:02.000Z",
+      "fileSize": "816.35 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:5433dc51dea885686d35321c6fc9c4a142c62824&dn=Obsessed.Lucy.rar"
+      ],
+      "modified": "2026-08-08T08:41:36+00:00"
+    },
+    "https://igg-games.com/spiritstead-free-download.html": {
+      "title": "Spiritstead",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:21:55.000Z",
+      "fileSize": "204.56 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:cd109c083df61411602a34f2800bcc76ca44391e&dn=Spiritstead.rar"
+      ],
+      "modified": "2026-08-08T08:40:58+00:00"
+    },
+    "https://igg-games.com/suika-game-free-download.html": {
+      "title": "Suika Game",
+      "version": null,
+      "releaseDate": "26 Jul, 2026",
+      "uploadDate": "2026-08-08T08:21:47.000Z",
+      "fileSize": "948.61 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:82bc4a43e2d11abfab95eb00a5372f1eb1e5cafb&dn=Suika.Game.rar"
+      ],
+      "modified": "2026-08-08T08:42:30+00:00"
+    },
+    "https://igg-games.com/cs-manager-free-download.html": {
+      "title": "CS Manager",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:21:40.000Z",
+      "fileSize": "254.33 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:c7bbad73daa91ce15040ec243bcd126a61324552&dn=CS.Manager.rar"
+      ],
+      "modified": "2026-08-08T08:42:05+00:00"
+    },
+    "https://igg-games.com/aooni2-free-download.html": {
+      "title": "Aooni2",
+      "version": null,
+      "releaseDate": "5 Aug, 2026",
+      "uploadDate": "2026-08-08T08:21:32.000Z",
+      "fileSize": "300.29 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:cc2aedb3546bb93c3ad11f941528209a92e7bfe4&dn=Aooni2.rar"
+      ],
+      "modified": "2026-08-08T08:42:23+00:00"
+    },
+    "https://igg-games.com/worship-demon-free-download.html": {
+      "title": "Worship Demon",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:21:24.000Z",
+      "fileSize": "1.21 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:1b78ba94375bf9205cc2a33078dd2a97dff61bc5&dn=Worship.Demon.rar"
+      ],
+      "modified": "2026-08-08T08:42:12+00:00"
+    },
+    "https://igg-games.com/my-fav-chill-streamer-dies-a-million-times%ef%bd%9c%e3%82%86%e3%82%8b%e3%82%86%e3%82%8b%e7%94%9f%e9%85%8d%e4%bf%a1%e3%81%99%e3%82%8b%e6%8e%a8%e3%81%97%e3%81%af100%e4%b8%87%e5%9b%9e%e6%ad%bb%e3%81%ac-f.html": {
+      "title": "My Fav Chill Streamer Dies a Million Times｜ゆるゆる生配信する推しは100万回死ぬ",
+      "version": null,
+      "releaseDate": "5 Aug, 2026",
+      "uploadDate": "2026-08-08T08:21:16.000Z",
+      "fileSize": "919.39 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:699dbb27519f50424a67ec786ebb2ab693222759&dn=My.Fav.Chill.Streamer.Dies.a.Million.Times100.rar"
+      ],
+      "modified": "2026-08-08T08:42:40+00:00"
+    },
+    "https://igg-games.com/the-forbidden-tomes-of-olipos-free-download.html": {
+      "title": "The Forbidden Tomes of Olipos",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:21:00.000Z",
+      "fileSize": "590.24 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:d410f1f80e42d784ab00f63059887f38f208ddaf&dn=The.Forbidden.Tomes.of.Olipos.rar"
+      ],
+      "modified": "2026-08-08T08:43:01+00:00"
+    },
+    "https://igg-games.com/infinite-ruins-free-download.html": {
+      "title": "Infinite Ruins",
+      "version": null,
+      "releaseDate": "27 Jul, 2026",
+      "uploadDate": "2026-08-08T08:20:53.000Z",
+      "fileSize": "69.52 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:ac0b3645a563044368fb965bf9947a2f603bc924&dn=Infinite.Ruins.rar"
+      ],
+      "modified": "2026-08-08T08:42:49+00:00"
+    },
+    "https://igg-games.com/pick-ball-free-download.html": {
+      "title": "Pick Ball",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:20:46.000Z",
+      "fileSize": "86.62 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:e4275b965ef61eb50d676d26657f77b154654253&dn=Pick.Ball.rar"
+      ],
+      "modified": "2026-08-08T08:43:10+00:00"
+    },
+    "https://igg-games.com/talespinner-free-download.html": {
+      "title": "Talespinner",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:20:38.000Z",
+      "fileSize": "388.10 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:2bfc00773f831695b662b4447043de1bcf155103&dn=Talespinner.rar"
+      ],
+      "modified": "2026-08-08T08:43:17+00:00"
+    },
+    "https://igg-games.com/toy-shop-tidy-up-free-download.html": {
+      "title": "Toy Shop Tidy Up",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:20:31.000Z",
+      "fileSize": "886.80 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:bbf9daab86631b5032409ddf114a00c650bbd504&dn=Toys.Shop.Tidy.Up.rar"
+      ],
+      "modified": "2026-08-08T08:43:44+00:00"
+    },
+    "https://igg-games.com/ai-faith-compute-_aifc-free-download.html": {
+      "title": "AI Faith: Compute [>_AIFC]",
+      "version": null,
+      "releaseDate": "5 Aug, 2026",
+      "uploadDate": "2026-08-08T08:20:18.000Z",
+      "fileSize": "259.87 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:31ed38584334dab637a977f1046518e1bc1f04f3&dn=AI.Faith.Compute.AIFC.rar"
+      ],
+      "modified": "2026-08-08T08:44:07+00:00"
+    },
+    "https://igg-games.com/ranchbound-free-download.html": {
+      "title": "Ranchbound",
+      "version": null,
+      "releaseDate": "5 Aug, 2026",
+      "uploadDate": "2026-08-08T08:20:10.000Z",
+      "fileSize": "479.30 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:89592b941c7e908c0c5735d6c2ae907c8097a3e0&dn=Ranchbound.rar"
+      ],
+      "modified": "2026-08-08T08:44:17+00:00"
+    },
+    "https://igg-games.com/connie-and-the-essence-of-chaos-free-download.html": {
+      "title": "Connie and the Essence of Chaos",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:20:02.000Z",
+      "fileSize": "314.31 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:11be9317313e6931e7e8c168c07b4dc0b806b5f8&dn=Connie.and.the.Essence.of.Chaos.rar"
+      ],
+      "modified": "2026-08-08T08:44:26+00:00"
+    },
+    "https://igg-games.com/capy-castaway-free-download.html": {
+      "title": "Capy Castaway",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:54.000Z",
+      "fileSize": "373.00 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:301302b9ec523432b75a844075e993093bfc2649&dn=Capy.Castaway.rar"
+      ],
+      "modified": "2026-08-08T08:44:32+00:00"
+    },
+    "https://igg-games.com/hocus-focus-free-download.html": {
+      "title": "Hocus Focus",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:46.000Z",
+      "fileSize": "6.99 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3f36b193a63a74954a039b9b631554c31f8314a1&dn=Hocus.Focus.rar"
+      ],
+      "modified": "2026-08-08T08:44:43+00:00"
+    },
+    "https://igg-games.com/monster-garden-monster-girls-labyrinth-free-download.html": {
+      "title": "Monster Garden: Monster Girls Labyrinth",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:39.000Z",
+      "fileSize": "680.02 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:61a3557379a6dcfe221d2af0c868461c4236573f&dn=Monster.Garden.Monster.Girls.Labyrinth.rar"
+      ],
+      "modified": "2026-08-08T08:44:49+00:00"
+    },
+    "https://igg-games.com/harem-vs-zombies-free-download.html": {
+      "title": "Harem vs Zombies",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:32.000Z",
+      "fileSize": "2.88 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:20efe26e7701d0743f6a13b8801c5c3b559b807c&dn=Harem.vs.Zombies.rar"
+      ],
+      "modified": "2026-08-08T08:44:56+00:00"
+    },
+    "https://igg-games.com/project-neon-free-download.html": {
+      "title": "Project Neon",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:24.000Z",
+      "fileSize": "8.81 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:df65dcaad292ae0a3c43e38f1423779a14d3e642&dn=Project.Neon.rar"
+      ],
+      "modified": "2026-08-08T08:45:04+00:00"
+    },
+    "https://igg-games.com/football-fictional-world-simulator-free-download.html": {
+      "title": "Football Fictional World Simulator",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:16.000Z",
+      "fileSize": "60.31 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3f121f3cb7b27802d3fe5bc854ff1d42c0c7a9ec&dn=Football.Fictional.World.Simulator.rar"
+      ],
+      "modified": "2026-08-08T08:45:26+00:00"
+    },
+    "https://igg-games.com/okugafuchi-shopping-arcade-free-download.html": {
+      "title": "OKUGAFUCHI Shopping Arcade",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:19:09.000Z",
+      "fileSize": "3.88 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:3a7caca9956497b9edd73a86a70ca70406c4e36e&dn=OKUGAFUCHI.Shopping.Arcade.rar"
+      ],
+      "modified": "2026-08-08T08:45:35+00:00"
+    },
+    "https://igg-games.com/moonlight-dialogue-free-download.html": {
+      "title": "Moonlight Dialogue",
+      "version": null,
+      "releaseDate": "16 Jul, 2026",
+      "uploadDate": "2026-08-08T08:19:01.000Z",
+      "fileSize": "2.42 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:488e2e9ddc4a590ee67263613b91dde03a34237c&dn=Moonlight.Dialogue.rar"
+      ],
+      "modified": "2026-08-08T08:45:45+00:00"
+    },
+    "https://igg-games.com/acrodrift-fpv-drone-simulator-free-download.html": {
+      "title": "ACRODRIFT: FPV Drone Simulator",
+      "version": null,
+      "releaseDate": "7 Aug, 2026",
+      "uploadDate": "2026-08-08T08:18:54.000Z",
+      "fileSize": "14.48 GB",
+      "uris": [
+        "magnet:?xt=urn:btih:70c343c958862ce7a20009de8cd2693974e4e359&dn=ACRODRIFT.FPV.Drone.Simulator.rar"
+      ],
+      "modified": "2026-08-08T08:45:56+00:00"
+    },
+    "https://igg-games.com/deadliest-pigeon-free-download.html": {
+      "title": "Deadliest Pigeon",
+      "version": null,
+      "releaseDate": "6 Aug, 2026",
+      "uploadDate": "2026-08-08T08:18:46.000Z",
+      "fileSize": "955.66 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:91618570c2373be046762bf8347a1fa53b18715d&dn=Deadliest.Pigeon.rar"
+      ],
+      "modified": "2026-08-08T08:46:05+00:00"
     }
   },
   "retry": {
-    "https://igg-games.com/night-lab-free-download.html": {
-      "modified": "2026-12-14T01:35:56+00:00",
-      "tries": 2
-    },
-    "https://igg-games.com/nivalis-nights-free-download.html": {
-      "modified": "2026-12-03T22:26:00+00:00",
-      "tries": 2
-    },
-    "https://igg-games.com/barotrauma-583631132-free-download.html": {
-      "modified": "2026-12-17T23:25:33+00:00",
-      "tries": 2
-    },
-    "https://igg-games.com/hollow-knight-silksong-free-download.html": {
-      "modified": "2026-12-17T23:25:23+00:00",
-      "tries": 3
-    },
-    "https://igg-games.com/incowmental-free-download.html": {
-      "modified": "2026-11-14T19:07:11+00:00",
-      "tries": 1
-    },
     "https://igg-games.com/burg-tag-free-download.html": {
       "modified": "2026-11-14T19:07:01+00:00",
       "tries": 1
@@ -43509,8 +44578,76 @@
       "modified": "2026-10-26T10:15:08+00:00",
       "tries": 1
     },
+    "https://igg-games.com/night-lab-free-download.html": {
+      "modified": "2026-12-14T01:35:56+00:00",
+      "tries": 3
+    },
+    "https://igg-games.com/nivalis-nights-free-download.html": {
+      "modified": "2026-12-03T22:26:00+00:00",
+      "tries": 3
+    },
+    "https://igg-games.com/barotrauma-583631132-free-download.html": {
+      "modified": "2026-12-17T23:25:33+00:00",
+      "tries": 3
+    },
+    "https://igg-games.com/incowmental-free-download.html": {
+      "modified": "2026-11-14T19:07:11+00:00",
+      "tries": 2
+    },
     "https://igg-games.com/royalty-free-for-all-free-download.html": {
       "modified": "2026-09-01T16:30:52+00:00",
+      "tries": 2
+    },
+    "https://igg-games.com/the-uninvited-macventure-series-free-download.html": {
+      "modified": "2026-09-10T21:39:13+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/warhounds-free-download.html": {
+      "modified": "2026-09-27T09:34:07+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/agent-64-spies-never-die-free-download.html": {
+      "modified": "2026-09-20T14:37:07+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/matchstick-cosmic-flame-free-download.html": {
+      "modified": "2026-08-16T16:53:02+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/crime-706844834-simulator-free-download.html": {
+      "modified": "2026-09-01T16:22:47+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/warhammer-40000-gladius-relics-war-694929632-free-download.html": {
+      "modified": "2026-12-10T22:11:52+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/wolfquest-anniversary-edition-pc-free-download.html": {
+      "modified": "2026-12-19T07:17:18+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/of-ash-and-steel-free-download.html": {
+      "modified": "2026-08-09T18:53:00+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/incursion-red-river-free-download.html": {
+      "modified": "2026-12-22T03:52:45+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/8am-the-shopping-mall-free-download.html": {
+      "modified": "2026-09-08T15:32:32+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/idle-inferno-free-download.html": {
+      "modified": "2026-08-08T08:21:08+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/mazey-village-free-download.html": {
+      "modified": "2026-10-18T00:43:53+00:00",
+      "tries": 1
+    },
+    "https://igg-games.com/patriotmemoirs-free-download.html": {
+      "modified": "2026-08-08T14:16:16+00:00",
       "tries": 1
     }
   }
